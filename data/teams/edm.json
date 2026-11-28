@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T00:01:01.097882-05:00",
+  "generatedAt": "2026-11-28T16:47:06.786366-05:00",
   "team": "EDM",
   "season": "2026\u201327",
   "seasonId": 20262027,
@@ -2694,16 +2694,16 @@
         "toi": "11:04"
       },
       {
-        "id": 8480842,
-        "name": "Filip Hallander",
-        "position": "C",
-        "headshot": "https://assets.nhle.com/mugs/nhl/20262027/EDM/8480842.png",
-        "gp": 15,
+        "id": 8483455,
+        "name": "Isaac Howard",
+        "position": "L",
+        "headshot": "https://assets.nhle.com/mugs/nhl/20262027/EDM/8483455.png",
+        "gp": 13,
         "goals": 1,
-        "assists": 0,
-        "points": 1,
-        "plusMinus": -3,
-        "toi": "10:20"
+        "assists": 2,
+        "points": 3,
+        "plusMinus": 0,
+        "toi": "8:53"
       }
     ],
     "defense": [

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T00:01:01.097882-05:00",
+  "generatedAt": "2026-11-28T16:47:06.786366-05:00",
   "team": "SEA",
   "season": "2026\u201327",
   "seasonId": 20262027,
@@ -2862,6 +2862,18 @@
         "sv": 0.881,
         "gaa": 3.570838,
         "so": 0
+      },
+      {
+        "id": 8483668,
+        "name": "Nikke Kokko",
+        "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SEA/8483668.png",
+        "gp": null,
+        "wins": null,
+        "losses": null,
+        "otl": null,
+        "sv": null,
+        "gaa": null,
+        "so": null
       }
     ]
   },

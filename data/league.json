@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T00:01:01.097882-05:00",
+  "generatedAt": "2026-11-28T16:47:06.786366-05:00",
   "season": "2026\u201327",
   "mode": "live",
   "weekLabel": "Week of Nov 23",
@@ -856,7 +856,7 @@
       "formDiff": 0,
       "formDirection": "flat",
       "nextLabel": "vs MTL",
-      "nextTitle": "Regular season \u00b7 Sat, Nov 28 \u00b7 4:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "108",
       "magicKind": "",
       "magicTitle": "108 more points guarantees Pacific top three, no matter how the rest of the West finishes. A win is worth 2. An overtime loss still hands the other team a point. The other route needs 112."
@@ -1199,7 +1199,7 @@
       "formDiff": -8,
       "formDirection": "down",
       "nextLabel": "@ VGK",
-      "nextTitle": "Regular season \u00b7 Sat, Nov 28 \u00b7 4:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "114",
       "magicKind": "",
       "magicTitle": "114 more points guarantees a wild card, no matter how the rest of the East finishes. A win is worth 2. An overtime loss still hands the other team a point. The other route needs 118."
@@ -2332,7 +2332,7 @@
         "formDiff": -8,
         "formDirection": "down",
         "nextLabel": "@ VGK",
-        "nextTitle": "Regular season \u00b7 Sat, Nov 28 \u00b7 4:00 PM",
+        "nextTitle": "Regular season \u00b7 Live",
         "magicValue": "114",
         "magicKind": "",
         "magicTitle": "114 more points guarantees a wild card, no matter how the rest of the East finishes. A win is worth 2. An overtime loss still hands the other team a point. The other route needs 118."
@@ -2740,7 +2740,7 @@
       "formDiff": -8,
       "formDirection": "down",
       "nextLabel": "@ VGK",
-      "nextTitle": "Regular season \u00b7 Sat, Nov 28 \u00b7 4:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "114",
       "magicKind": "",
       "magicTitle": "114 more points guarantees a wild card, no matter how the rest of the East finishes. A win is worth 2. An overtime loss still hands the other team a point. The other route needs 118.",
@@ -3354,7 +3354,7 @@
       "formDiff": 0,
       "formDirection": "flat",
       "nextLabel": "vs MTL",
-      "nextTitle": "Regular season \u00b7 Sat, Nov 28 \u00b7 4:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "108",
       "magicKind": "",
       "magicTitle": "108 more points guarantees Pacific top three, no matter how the rest of the West finishes. A win is worth 2. An overtime loss still hands the other team a point. The other route needs 112.",
@@ -5265,8 +5265,8 @@
     {
       "id": 2026020415,
       "date": "2026-11-28",
-      "status": "Sat, Nov 28 \u00b7 4:00 PM",
-      "live": false,
+      "status": "Live",
+      "live": true,
       "completed": false,
       "exhibition": false,
       "venue": "T-Mobile Arena",
@@ -5277,7 +5277,7 @@
         "nickname": "Golden Knights",
         "logo": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
         "record": "15-7-5",
-        "score": ""
+        "score": 2
       },
       "away": {
         "abbr": "MTL",
@@ -5285,7 +5285,7 @@
         "nickname": "Canadiens",
         "logo": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
         "record": "14-8-4",
-        "score": ""
+        "score": 1
       }
     },
     {

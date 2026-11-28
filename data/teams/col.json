@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T00:01:01.097882-05:00",
+  "generatedAt": "2026-11-28T16:47:06.786366-05:00",
   "team": "COL",
   "season": "2026\u201327",
   "seasonId": 20262027,
@@ -2828,6 +2828,18 @@
         "sv": 0.883,
         "gaa": 3.381148,
         "so": 1
+      },
+      {
+        "id": 8481529,
+        "name": "Trent Miner",
+        "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8481529.png",
+        "gp": null,
+        "wins": null,
+        "losses": null,
+        "otl": null,
+        "sv": null,
+        "gaa": null,
+        "so": null
       }
     ]
   },
