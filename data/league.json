@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T06:03:08.680655-05:00",
+  "generatedAt": "2026-11-29T14:20:02.136981-05:00",
   "season": "2026\u201327",
   "mode": "live",
   "weekLabel": "Week of Nov 23",
@@ -513,7 +513,7 @@
       "formDiff": 1,
       "formDirection": "up",
       "nextLabel": "@ CHI",
-      "nextTitle": "Regular season \u00b7 Sun, Nov 29 \u00b7 2:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "103",
       "magicKind": "",
       "magicTitle": "103 more points guarantees a wild card, no matter how the rest of the West finishes. A win is worth 2. An overtime loss still hands the other team a point. The other route needs 109."
@@ -1640,7 +1640,7 @@
       "formDiff": 6,
       "formDirection": "up",
       "nextLabel": "vs MIN",
-      "nextTitle": "Regular season \u00b7 Sun, Nov 29 \u00b7 2:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "\u2014",
       "magicKind": "",
       "magicTitle": "Every contender can still finish level with a club that wins out. The clinch number appears once rivals are capped."
@@ -2085,7 +2085,7 @@
         "formDiff": 6,
         "formDirection": "up",
         "nextLabel": "vs MIN",
-        "nextTitle": "Regular season \u00b7 Sun, Nov 29 \u00b7 2:00 PM",
+        "nextTitle": "Regular season \u00b7 Live",
         "magicValue": "\u2014",
         "magicKind": "",
         "magicTitle": "Every contender can still finish level with a club that wins out. The clinch number appears once rivals are capped."
@@ -3252,7 +3252,7 @@
       "formDiff": 1,
       "formDirection": "up",
       "nextLabel": "@ CHI",
-      "nextTitle": "Regular season \u00b7 Sun, Nov 29 \u00b7 2:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "103",
       "magicKind": "",
       "magicTitle": "103 more points guarantees a wild card, no matter how the rest of the West finishes. A win is worth 2. An overtime loss still hands the other team a point. The other route needs 109.",
@@ -3915,7 +3915,7 @@
       "formDiff": 6,
       "formDirection": "up",
       "nextLabel": "vs MIN",
-      "nextTitle": "Regular season \u00b7 Sun, Nov 29 \u00b7 2:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "\u2014",
       "magicKind": "",
       "magicTitle": "Every contender can still finish level with a club that wins out. The clinch number appears once rivals are capped.",
@@ -4170,7 +4170,7 @@
       "formDiff": 1,
       "formDirection": "up",
       "nextLabel": "@ CHI",
-      "nextTitle": "Regular season \u00b7 Sun, Nov 29 \u00b7 2:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "103",
       "magicKind": "",
       "magicTitle": "103 more points guarantees a wild card, no matter how the rest of the West finishes. A win is worth 2. An overtime loss still hands the other team a point. The other route needs 109."
@@ -5629,8 +5629,8 @@
     {
       "id": 2026020428,
       "date": "2026-11-29",
-      "status": "Sun, Nov 29 \u00b7 2:00 PM",
-      "live": false,
+      "status": "Live",
+      "live": true,
       "completed": false,
       "exhibition": false,
       "venue": "United Center",
@@ -5641,7 +5641,7 @@
         "nickname": "Blackhawks",
         "logo": "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg",
         "record": "10-14-2",
-        "score": ""
+        "score": 1
       },
       "away": {
         "abbr": "MIN",
@@ -5649,7 +5649,7 @@
         "nickname": "Wild",
         "logo": "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg",
         "record": "18-4-6",
-        "score": ""
+        "score": 0
       }
     },
     {

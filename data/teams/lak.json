@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T06:03:08.680655-05:00",
+  "generatedAt": "2026-11-29T14:20:02.136981-05:00",
   "team": "LAK",
   "season": "2026\u201327",
   "seasonId": 20262027,
@@ -2602,8 +2602,8 @@
         "headshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8478550.png",
         "gp": 20,
         "goals": 10,
-        "assists": 14,
-        "points": 24,
+        "assists": 15,
+        "points": 25,
         "plusMinus": -5,
         "toi": "20:56"
       },
@@ -2820,8 +2820,8 @@
         "headshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8476879.png",
         "gp": 13,
         "goals": 0,
-        "assists": 2,
-        "points": 2,
+        "assists": 3,
+        "points": 3,
         "plusMinus": 0,
         "toi": "15:27"
       }
