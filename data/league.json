@@ -1,52 +1,52 @@
 {
-  "generatedAt": "2026-11-29T20:38:52.529238-05:00",
+  "generatedAt": "2026-11-30T05:39:32.862888-05:00",
   "season": "2026\u201327",
   "mode": "live",
-  "weekLabel": "Week of Nov 23",
+  "weekLabel": "Week of Nov 30",
   "rankBaseline": {
     "CAR": 1,
-    "MIN": 2,
-    "EDM": 3,
-    "TBL": 4,
-    "OTT": 5,
-    "DAL": 6,
-    "BOS": 7,
-    "MTL": 8,
-    "VGK": 9,
-    "COL": 10,
-    "NJD": 11,
-    "NYI": 12,
-    "STL": 13,
-    "NSH": 14,
-    "NYR": 15,
-    "FLA": 16,
-    "UTA": 17,
-    "WPG": 18,
-    "BUF": 19,
-    "SEA": 20,
-    "SJS": 21,
-    "PHI": 22,
-    "CGY": 23,
+    "COL": 2,
+    "NJD": 3,
+    "MIN": 4,
+    "VGK": 5,
+    "EDM": 6,
+    "OTT": 7,
+    "NSH": 8,
+    "DAL": 9,
+    "TBL": 10,
+    "FLA": 11,
+    "BOS": 12,
+    "NYI": 13,
+    "WPG": 14,
+    "STL": 15,
+    "UTA": 16,
+    "NYR": 17,
+    "SEA": 18,
+    "MTL": 19,
+    "WSH": 20,
+    "BUF": 21,
+    "LAK": 22,
+    "DET": 23,
     "ANA": 24,
-    "WSH": 25,
-    "CBJ": 26,
-    "DET": 27,
-    "LAK": 28,
-    "CHI": 29,
-    "TOR": 30,
-    "PIT": 31,
+    "CHI": 25,
+    "TOR": 26,
+    "PHI": 27,
+    "CGY": 28,
+    "SJS": 29,
+    "PIT": 30,
+    "CBJ": 31,
     "VAN": 32
   },
-  "rankBaselineWeek": "2026-11-23",
+  "rankBaselineWeek": "2026-11-30",
   "ticker": [
-    "WEEK OF NOV 23",
+    "WEEK OF NOV 30",
     "NO. 1 CAR 20-3-3",
     "EAST CUT MTL 32 PTS",
     "WEST CUT WPG 32 PTS",
     "HOT COL +10 LAST 3"
   ],
   "narrative": {
-    "kicker": "Week of Nov 23",
+    "kicker": "Week of Nov 30",
     "headline": "The Avalanche are the team on the rise",
     "blurb": "52 games on this week's slate. The Hurricanes are No. 1 at 20-3-3 with a +48 goal differential. The East's last playoff spot is the Canadiens on 32 points. The West's last spot is the Jets on 32 points. The Avalanche lead the heat check at 3-0-0 and +10 goals over the last three games."
   },
@@ -161,7 +161,7 @@
       "soWins": 2,
       "playoffPct": 81.0,
       "rank": 19,
-      "move": -11,
+      "move": 0,
       "power": 52,
       "seed": 8,
       "path": "Wild card",
@@ -210,7 +210,7 @@
       "soWins": 1,
       "playoffPct": 47.2,
       "rank": 14,
-      "move": 4,
+      "move": 0,
       "power": 56,
       "seed": 8,
       "path": "Wild card",
@@ -504,7 +504,7 @@
       "soWins": 1,
       "playoffPct": 97.0,
       "rank": 2,
-      "move": 8,
+      "move": 0,
       "power": 66,
       "seed": 4,
       "path": "Central 2",
@@ -553,7 +553,7 @@
       "soWins": 2,
       "playoffPct": 99.6,
       "rank": 3,
-      "move": 8,
+      "move": 0,
       "power": 66,
       "seed": 3,
       "path": "Metropolitan 2",
@@ -602,7 +602,7 @@
       "soWins": 0,
       "playoffPct": 99.8,
       "rank": 4,
-      "move": -2,
+      "move": 0,
       "power": 65,
       "seed": 1,
       "path": "Central 1",
@@ -651,7 +651,7 @@
       "soWins": 2,
       "playoffPct": 99.9,
       "rank": 5,
-      "move": 4,
+      "move": 0,
       "power": 63,
       "seed": 3,
       "path": "Pacific 2",
@@ -700,7 +700,7 @@
       "soWins": 1,
       "playoffPct": 100.0,
       "rank": 6,
-      "move": -3,
+      "move": 0,
       "power": 63,
       "seed": 2,
       "path": "Pacific 1",
@@ -749,7 +749,7 @@
       "soWins": 2,
       "playoffPct": 98.2,
       "rank": 7,
-      "move": -2,
+      "move": 0,
       "power": 62,
       "seed": 2,
       "path": "Atlantic 1",
@@ -798,7 +798,7 @@
       "soWins": 2,
       "playoffPct": 93.8,
       "rank": 8,
-      "move": 6,
+      "move": 0,
       "power": 62,
       "seed": 5,
       "path": "Central 3",
@@ -847,7 +847,7 @@
       "soWins": 2,
       "playoffPct": 93.3,
       "rank": 9,
-      "move": -3,
+      "move": 0,
       "power": 61,
       "seed": 7,
       "path": "Wild card",
@@ -896,7 +896,7 @@
       "soWins": 0,
       "playoffPct": 98.5,
       "rank": 10,
-      "move": -6,
+      "move": 0,
       "power": 59,
       "seed": 4,
       "path": "Atlantic 2",
@@ -945,7 +945,7 @@
       "soWins": 0,
       "playoffPct": 83.2,
       "rank": 11,
-      "move": 5,
+      "move": 0,
       "power": 59,
       "seed": 5,
       "path": "Atlantic 3",
@@ -994,7 +994,7 @@
       "soWins": 1,
       "playoffPct": 93.9,
       "rank": 12,
-      "move": -5,
+      "move": 0,
       "power": 59,
       "seed": 7,
       "path": "Wild card",
@@ -1043,7 +1043,7 @@
       "soWins": 2,
       "playoffPct": 76.6,
       "rank": 13,
-      "move": -1,
+      "move": 0,
       "power": 57,
       "seed": 6,
       "path": "Metropolitan 3",
@@ -1092,7 +1092,7 @@
       "soWins": 1,
       "playoffPct": 47.2,
       "rank": 14,
-      "move": 4,
+      "move": 0,
       "power": 56,
       "seed": 8,
       "path": "Wild card",
@@ -1141,7 +1141,7 @@
       "soWins": 2,
       "playoffPct": 45.0,
       "rank": 15,
-      "move": -2,
+      "move": 0,
       "power": 55,
       "seed": 9,
       "path": "Out",
@@ -1190,7 +1190,7 @@
       "soWins": 1,
       "playoffPct": 23.4,
       "rank": 16,
-      "move": 1,
+      "move": 0,
       "power": 54,
       "seed": 10,
       "path": "Out",
@@ -1239,7 +1239,7 @@
       "soWins": 0,
       "playoffPct": 38.2,
       "rank": 17,
-      "move": -2,
+      "move": 0,
       "power": 53,
       "seed": 9,
       "path": "Out",
@@ -1288,7 +1288,7 @@
       "soWins": 2,
       "playoffPct": 72.3,
       "rank": 18,
-      "move": 2,
+      "move": 0,
       "power": 53,
       "seed": 6,
       "path": "Pacific 3",
@@ -1337,7 +1337,7 @@
       "soWins": 2,
       "playoffPct": 81.0,
       "rank": 19,
-      "move": -11,
+      "move": 0,
       "power": 52,
       "seed": 8,
       "path": "Wild card",
@@ -1386,7 +1386,7 @@
       "soWins": 0,
       "playoffPct": 18.9,
       "rank": 20,
-      "move": 5,
+      "move": 0,
       "power": 52,
       "seed": 12,
       "path": "Out",
@@ -1435,7 +1435,7 @@
       "soWins": 0,
       "playoffPct": 9.8,
       "rank": 21,
-      "move": -2,
+      "move": 0,
       "power": 52,
       "seed": 10,
       "path": "Out",
@@ -1484,7 +1484,7 @@
       "soWins": 1,
       "playoffPct": 14.5,
       "rank": 22,
-      "move": 6,
+      "move": 0,
       "power": 49,
       "seed": 15,
       "path": "Out",
@@ -1533,7 +1533,7 @@
       "soWins": 2,
       "playoffPct": 0.5,
       "rank": 23,
-      "move": 4,
+      "move": 0,
       "power": 48,
       "seed": 14,
       "path": "Out",
@@ -1631,7 +1631,7 @@
       "soWins": 0,
       "playoffPct": 0.1,
       "rank": 25,
-      "move": 4,
+      "move": 0,
       "power": 48,
       "seed": 14,
       "path": "Out",
@@ -1680,7 +1680,7 @@
       "soWins": 0,
       "playoffPct": 0.2,
       "rank": 26,
-      "move": 4,
+      "move": 0,
       "power": 46,
       "seed": 13,
       "path": "Out",
@@ -1729,7 +1729,7 @@
       "soWins": 0,
       "playoffPct": 1.0,
       "rank": 27,
-      "move": -5,
+      "move": 0,
       "power": 45,
       "seed": 11,
       "path": "Out",
@@ -1778,7 +1778,7 @@
       "soWins": 0,
       "playoffPct": 2.1,
       "rank": 28,
-      "move": -5,
+      "move": 0,
       "power": 45,
       "seed": 13,
       "path": "Out",
@@ -1827,7 +1827,7 @@
       "soWins": 3,
       "playoffPct": 6.2,
       "rank": 29,
-      "move": -8,
+      "move": 0,
       "power": 44,
       "seed": 11,
       "path": "Out",
@@ -1876,7 +1876,7 @@
       "soWins": 2,
       "playoffPct": 0.1,
       "rank": 30,
-      "move": 1,
+      "move": 0,
       "power": 42,
       "seed": 15,
       "path": "Out",
@@ -1925,7 +1925,7 @@
       "soWins": 2,
       "playoffPct": 0.3,
       "rank": 31,
-      "move": -5,
+      "move": 0,
       "power": 41,
       "seed": 16,
       "path": "Out",
@@ -2027,7 +2027,7 @@
         "soWins": 1,
         "playoffPct": 97.0,
         "rank": 2,
-        "move": 8,
+        "move": 0,
         "power": 66,
         "seed": 4,
         "path": "Central 2",
@@ -2076,7 +2076,7 @@
         "soWins": 0,
         "playoffPct": 18.9,
         "rank": 20,
-        "move": 5,
+        "move": 0,
         "power": 52,
         "seed": 12,
         "path": "Out",
@@ -2174,7 +2174,7 @@
         "soWins": 2,
         "playoffPct": 0.5,
         "rank": 23,
-        "move": 4,
+        "move": 0,
         "power": 48,
         "seed": 14,
         "path": "Out",
@@ -2225,7 +2225,7 @@
         "soWins": 2,
         "playoffPct": 81.0,
         "rank": 19,
-        "move": -11,
+        "move": 0,
         "power": 52,
         "seed": 8,
         "path": "Wild card",
@@ -2323,7 +2323,7 @@
         "soWins": 3,
         "playoffPct": 6.2,
         "rank": 29,
-        "move": -8,
+        "move": 0,
         "power": 44,
         "seed": 11,
         "path": "Out",
@@ -2372,7 +2372,7 @@
         "soWins": 0,
         "playoffPct": 98.5,
         "rank": 10,
-        "move": -6,
+        "move": 0,
         "power": 59,
         "seed": 4,
         "path": "Atlantic 2",
@@ -2476,7 +2476,7 @@
       "soWins": 2,
       "playoffPct": 98.2,
       "rank": 7,
-      "move": -2,
+      "move": 0,
       "power": 62,
       "seed": 2,
       "path": "Atlantic 1",
@@ -2527,7 +2527,7 @@
       "soWins": 2,
       "playoffPct": 99.6,
       "rank": 3,
-      "move": 8,
+      "move": 0,
       "power": 66,
       "seed": 3,
       "path": "Metropolitan 2",
@@ -2578,7 +2578,7 @@
       "soWins": 0,
       "playoffPct": 98.5,
       "rank": 10,
-      "move": -6,
+      "move": 0,
       "power": 59,
       "seed": 4,
       "path": "Atlantic 2",
@@ -2629,7 +2629,7 @@
       "soWins": 0,
       "playoffPct": 83.2,
       "rank": 11,
-      "move": 5,
+      "move": 0,
       "power": 59,
       "seed": 5,
       "path": "Atlantic 3",
@@ -2680,7 +2680,7 @@
       "soWins": 2,
       "playoffPct": 76.6,
       "rank": 13,
-      "move": -1,
+      "move": 0,
       "power": 57,
       "seed": 6,
       "path": "Metropolitan 3",
@@ -2731,7 +2731,7 @@
       "soWins": 1,
       "playoffPct": 93.9,
       "rank": 12,
-      "move": -5,
+      "move": 0,
       "power": 59,
       "seed": 7,
       "path": "Wild card",
@@ -2782,7 +2782,7 @@
       "soWins": 2,
       "playoffPct": 81.0,
       "rank": 19,
-      "move": -11,
+      "move": 0,
       "power": 52,
       "seed": 8,
       "path": "Wild card",
@@ -2833,7 +2833,7 @@
       "soWins": 0,
       "playoffPct": 38.2,
       "rank": 17,
-      "move": -2,
+      "move": 0,
       "power": 53,
       "seed": 9,
       "path": "Out",
@@ -2884,7 +2884,7 @@
       "soWins": 0,
       "playoffPct": 9.8,
       "rank": 21,
-      "move": -2,
+      "move": 0,
       "power": 52,
       "seed": 10,
       "path": "Out",
@@ -2935,7 +2935,7 @@
       "soWins": 0,
       "playoffPct": 1.0,
       "rank": 27,
-      "move": -5,
+      "move": 0,
       "power": 45,
       "seed": 11,
       "path": "Out",
@@ -2986,7 +2986,7 @@
       "soWins": 0,
       "playoffPct": 18.9,
       "rank": 20,
-      "move": 5,
+      "move": 0,
       "power": 52,
       "seed": 12,
       "path": "Out",
@@ -3037,7 +3037,7 @@
       "soWins": 0,
       "playoffPct": 0.2,
       "rank": 26,
-      "move": 4,
+      "move": 0,
       "power": 46,
       "seed": 13,
       "path": "Out",
@@ -3088,7 +3088,7 @@
       "soWins": 2,
       "playoffPct": 0.5,
       "rank": 23,
-      "move": 4,
+      "move": 0,
       "power": 48,
       "seed": 14,
       "path": "Out",
@@ -3139,7 +3139,7 @@
       "soWins": 2,
       "playoffPct": 0.1,
       "rank": 30,
-      "move": 1,
+      "move": 0,
       "power": 42,
       "seed": 15,
       "path": "Out",
@@ -3190,7 +3190,7 @@
       "soWins": 2,
       "playoffPct": 0.3,
       "rank": 31,
-      "move": -5,
+      "move": 0,
       "power": 41,
       "seed": 16,
       "path": "Out",
@@ -3243,7 +3243,7 @@
       "soWins": 0,
       "playoffPct": 99.8,
       "rank": 4,
-      "move": -2,
+      "move": 0,
       "power": 65,
       "seed": 1,
       "path": "Central 1",
@@ -3294,7 +3294,7 @@
       "soWins": 1,
       "playoffPct": 100.0,
       "rank": 6,
-      "move": -3,
+      "move": 0,
       "power": 63,
       "seed": 2,
       "path": "Pacific 1",
@@ -3345,7 +3345,7 @@
       "soWins": 2,
       "playoffPct": 99.9,
       "rank": 5,
-      "move": 4,
+      "move": 0,
       "power": 63,
       "seed": 3,
       "path": "Pacific 2",
@@ -3396,7 +3396,7 @@
       "soWins": 1,
       "playoffPct": 97.0,
       "rank": 2,
-      "move": 8,
+      "move": 0,
       "power": 66,
       "seed": 4,
       "path": "Central 2",
@@ -3447,7 +3447,7 @@
       "soWins": 2,
       "playoffPct": 93.8,
       "rank": 8,
-      "move": 6,
+      "move": 0,
       "power": 62,
       "seed": 5,
       "path": "Central 3",
@@ -3498,7 +3498,7 @@
       "soWins": 2,
       "playoffPct": 72.3,
       "rank": 18,
-      "move": 2,
+      "move": 0,
       "power": 53,
       "seed": 6,
       "path": "Pacific 3",
@@ -3549,7 +3549,7 @@
       "soWins": 2,
       "playoffPct": 93.3,
       "rank": 9,
-      "move": -3,
+      "move": 0,
       "power": 61,
       "seed": 7,
       "path": "Wild card",
@@ -3600,7 +3600,7 @@
       "soWins": 1,
       "playoffPct": 47.2,
       "rank": 14,
-      "move": 4,
+      "move": 0,
       "power": 56,
       "seed": 8,
       "path": "Wild card",
@@ -3651,7 +3651,7 @@
       "soWins": 2,
       "playoffPct": 45.0,
       "rank": 15,
-      "move": -2,
+      "move": 0,
       "power": 55,
       "seed": 9,
       "path": "Out",
@@ -3702,7 +3702,7 @@
       "soWins": 1,
       "playoffPct": 23.4,
       "rank": 16,
-      "move": 1,
+      "move": 0,
       "power": 54,
       "seed": 10,
       "path": "Out",
@@ -3753,7 +3753,7 @@
       "soWins": 3,
       "playoffPct": 6.2,
       "rank": 29,
-      "move": -8,
+      "move": 0,
       "power": 44,
       "seed": 11,
       "path": "Out",
@@ -3855,7 +3855,7 @@
       "soWins": 0,
       "playoffPct": 2.1,
       "rank": 28,
-      "move": -5,
+      "move": 0,
       "power": 45,
       "seed": 13,
       "path": "Out",
@@ -3906,7 +3906,7 @@
       "soWins": 0,
       "playoffPct": 0.1,
       "rank": 25,
-      "move": 4,
+      "move": 0,
       "power": 48,
       "seed": 14,
       "path": "Out",
@@ -3957,7 +3957,7 @@
       "soWins": 1,
       "playoffPct": 14.5,
       "rank": 22,
-      "move": 6,
+      "move": 0,
       "power": 49,
       "seed": 15,
       "path": "Out",
@@ -4063,7 +4063,7 @@
       "soWins": 2,
       "playoffPct": 98.2,
       "rank": 7,
-      "move": -2,
+      "move": 0,
       "power": 62,
       "seed": 2,
       "path": "Atlantic 1",
@@ -4161,7 +4161,7 @@
       "soWins": 0,
       "playoffPct": 99.8,
       "rank": 4,
-      "move": -2,
+      "move": 0,
       "power": 65,
       "seed": 1,
       "path": "Central 1",
@@ -4210,7 +4210,7 @@
       "soWins": 1,
       "playoffPct": 100.0,
       "rank": 6,
-      "move": -3,
+      "move": 0,
       "power": 63,
       "seed": 2,
       "path": "Pacific 1",
@@ -4226,6 +4226,1360 @@
     }
   ],
   "thisWeek": [
+    {
+      "id": 2026020430,
+      "date": "2026-11-30",
+      "status": "Mon, Nov 30 \u00b7 1:00 PM",
+      "live": false,
+      "completed": false,
+      "exhibition": false,
+      "venue": "Bridgestone Arena",
+      "broadcast": "NHLN, SCRIPPS, TSN5",
+      "home": {
+        "abbr": "NSH",
+        "name": "Nashville Predators",
+        "nickname": "Predators",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg",
+        "record": "14-6-6",
+        "score": ""
+      },
+      "away": {
+        "abbr": "OTT",
+        "name": "Ottawa Senators",
+        "nickname": "Senators",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg",
+        "record": "17-8-3",
+        "score": ""
+      }
+    },
+    {
+      "id": 2026020431,
+      "date": "2026-11-30",
+      "status": "Mon, Nov 30 \u00b7 7:00 PM",
+      "live": false,
+      "completed": false,
+      "exhibition": false,
+      "venue": "Madison Square Garden",
+      "broadcast": "MSG, HHN, CARNHL",
+      "home": {
+        "abbr": "NYR",
+        "name": "NY Rangers",
+        "nickname": "Rangers",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
+        "record": "14-11-1",
+        "score": ""
+      },
+      "away": {
+        "abbr": "CAR",
+        "name": "Carolina Hurricanes",
+        "nickname": "Hurricanes",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg",
+        "record": "20-3-3",
+        "score": ""
+      }
+    },
+    {
+      "id": 2026020432,
+      "date": "2026-11-30",
+      "status": "Mon, Nov 30 \u00b7 7:00 PM",
+      "live": false,
+      "completed": false,
+      "exhibition": false,
+      "venue": "PPG Paints Arena",
+      "broadcast": "TVAS, WWHO, CBJHN",
+      "home": {
+        "abbr": "PIT",
+        "name": "Pittsburgh Penguins",
+        "nickname": "Penguins",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg",
+        "record": "9-15-2",
+        "score": ""
+      },
+      "away": {
+        "abbr": "CBJ",
+        "name": "Columbus Blue Jackets",
+        "nickname": "Blue Jackets",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg",
+        "record": "9-14-1",
+        "score": ""
+      }
+    },
+    {
+      "id": 2026020433,
+      "date": "2026-11-30",
+      "status": "Mon, Nov 30 \u00b7 7:30 PM",
+      "live": false,
+      "completed": false,
+      "exhibition": false,
+      "venue": "Scotiabank Arena",
+      "broadcast": "SN+, NBCSP",
+      "home": {
+        "abbr": "TOR",
+        "name": "Toronto Maple Leafs",
+        "nickname": "Maple Leafs",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg",
+        "record": "10-14-4",
+        "score": ""
+      },
+      "away": {
+        "abbr": "PHI",
+        "name": "Philadelphia Flyers",
+        "nickname": "Flyers",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
+        "record": "10-13-6",
+        "score": ""
+      }
+    },
+    {
+      "id": 2026020434,
+      "date": "2026-11-30",
+      "status": "Mon, Nov 30 \u00b7 7:30 PM",
+      "live": false,
+      "completed": false,
+      "exhibition": false,
+      "venue": "Canada Life Centre",
+      "broadcast": "SN+, CHSN",
+      "home": {
+        "abbr": "WPG",
+        "name": "Winnipeg Jets",
+        "nickname": "Jets",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg",
+        "record": "14-10-4",
+        "score": ""
+      },
+      "away": {
+        "abbr": "CHI",
+        "name": "Chicago Blackhawks",
+        "nickname": "Blackhawks",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg",
+        "record": "11-14-2",
+        "score": ""
+      }
+    },
+    {
+      "id": 2026020435,
+      "date": "2026-11-30",
+      "status": "Mon, Nov 30 \u00b7 9:30 PM",
+      "live": false,
+      "completed": false,
+      "exhibition": false,
+      "venue": "Delta Center",
+      "broadcast": "Mammoth+, Utah16, TSN2",
+      "home": {
+        "abbr": "UTA",
+        "name": "Utah Mammoth",
+        "nickname": "Mammoth",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg",
+        "record": "14-11-3",
+        "score": ""
+      },
+      "away": {
+        "abbr": "MTL",
+        "name": "Montr\u00e9al Canadiens",
+        "nickname": "Canadiens",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
+        "record": "14-9-4",
+        "score": ""
+      }
+    },
+    {
+      "id": 2026020436,
+      "date": "2026-12-01",
+      "status": "Tue, Dec 1 \u00b7 7:00 PM",
+      "live": false,
+      "completed": false,
+      "exhibition": false,
+      "venue": "Little Caesars Arena",
+      "broadcast": "SNW, DSN",
+      "home": {
+        "abbr": "DET",
+        "name": "Detroit Red Wings",
+        "nickname": "Red Wings",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
+        "record": "10-13-3",
+        "score": ""
+      },
+      "away": {
+        "abbr": "CGY",
+        "name": "Calgary Flames",
+        "nickname": "Flames",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg",
+        "record": "11-15-2",
+        "score": ""
+      }
+    },
+    {
+      "id": 2026020437,
+      "date": "2026-12-01",
+      "status": "Tue, Dec 1 \u00b7 7:30 PM",
+      "live": false,
+      "completed": false,
+      "exhibition": false,
+      "venue": "Prudential Center",
+      "broadcast": "ESPN+, HULU, Disney+",
+      "home": {
+        "abbr": "NJD",
+        "name": "New Jersey Devils",
+        "nickname": "Devils",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg",
+        "record": "19-8-0",
+        "score": ""
+      },
+      "away": {
+        "abbr": "SJS",
+        "name": "San Jose Sharks",
+        "nickname": "Sharks",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
+        "record": "12-15-2",
+        "score": ""
+      }
+    },
+    {
+      "id": 2026020438,
+      "date": "2026-12-01",
+      "status": "Tue, Dec 1 \u00b7 7:00 PM",
+      "live": false,
+      "completed": false,
+      "exhibition": false,
+      "venue": "UBS Arena",
+      "broadcast": "SCRIPPS, MSGSN",
+      "home": {
+        "abbr": "NYI",
+        "name": "NY Islanders",
+        "nickname": "Islanders",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg",
+        "record": "13-8-5",
+        "score": ""
+      },
+      "away": {
+        "abbr": "FLA",
+        "name": "Florida Panthers",
+        "nickname": "Panthers",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg",
+        "record": "15-9-3",
+        "score": ""
+      }
+    },
+    {
+      "id": 2026020439,
+      "date": "2026-12-01",
+      "status": "Tue, Dec 1 \u00b7 7:00 PM",
+      "live": false,
+      "completed": false,
+      "exhibition": false,
+      "venue": "Capital One Arena",
+      "broadcast": "SNP, MNMT",
+      "home": {
+        "abbr": "WSH",
+        "name": "Washington Capitals",
+        "nickname": "Capitals",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg",
+        "record": "12-12-0",
+        "score": ""
+      },
+      "away": {
+        "abbr": "VAN",
+        "name": "Vancouver Canucks",
+        "nickname": "Canucks",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg",
+        "record": "6-21-2",
+        "score": ""
+      }
+    },
+    {
+      "id": 2026020440,
+      "date": "2026-12-01",
+      "status": "Tue, Dec 1 \u00b7 8:00 PM",
+      "live": false,
+      "completed": false,
+      "exhibition": false,
+      "venue": "TD Garden",
+      "broadcast": "TNT, truTV, HBO MAX",
+      "home": {
+        "abbr": "BOS",
+        "name": "Boston Bruins",
+        "nickname": "Bruins",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg",
+        "record": "16-9-1",
+        "score": ""
+      },
+      "away": {
+        "abbr": "COL",
+        "name": "Colorado Avalanche",
+        "nickname": "Avalanche",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
+        "record": "16-7-3",
+        "score": ""
+      }
+    },
+    {
+      "id": 2026020441,
+      "date": "2026-12-01",
+      "status": "Tue, Dec 1 \u00b7 8:00 PM",
+      "live": false,
+      "completed": false,
+      "exhibition": false,
+      "venue": "Rogers Place",
+      "broadcast": "SN, SN1, TVAS2",
+      "home": {
+        "abbr": "EDM",
+        "name": "Edmonton Oilers",
+        "nickname": "Oilers",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg",
+        "record": "18-7-4",
+        "score": ""
+      },
+      "away": {
+        "abbr": "BUF",
+        "name": "Buffalo Sabres",
+        "nickname": "Sabres",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg",
+        "record": "11-11-4",
+        "score": ""
+      }
+    },
+    {
+      "id": 2026020442,
+      "date": "2026-12-01",
+      "status": "Tue, Dec 1 \u00b7 9:40 PM",
+      "live": false,
+      "completed": false,
+      "exhibition": false,
+      "venue": "Climate Pledge Arena",
+      "broadcast": "Prime Video, KONG",
+      "home": {
+        "abbr": "SEA",
+        "name": "Seattle Kraken",
+        "nickname": "Kraken",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg",
+        "record": "12-10-2",
+        "score": ""
+      },
+      "away": {
+        "abbr": "DAL",
+        "name": "Dallas Stars",
+        "nickname": "Stars",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg",
+        "record": "16-8-2",
+        "score": ""
+      }
+    },
+    {
+      "id": 2026020443,
+      "date": "2026-12-01",
+      "status": "Tue, Dec 1 \u00b7 10:00 PM",
+      "live": false,
+      "completed": false,
+      "exhibition": false,
+      "venue": "Honda Center",
+      "broadcast": "TVAS, Prime Video, Wild+",
+      "home": {
+        "abbr": "ANA",
+        "name": "Anaheim Ducks",
+        "nickname": "Ducks",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg",
+        "record": "12-15-1",
+        "score": ""
+      },
+      "away": {
+        "abbr": "MIN",
+        "name": "Minnesota Wild",
+        "nickname": "Wild",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg",
+        "record": "18-5-6",
+        "score": ""
+      }
+    },
+    {
+      "id": 2026020444,
+      "date": "2026-12-01",
+      "status": "Tue, Dec 1 \u00b7 10:00 PM",
+      "live": false,
+      "completed": false,
+      "exhibition": false,
+      "venue": "Crypto.com Arena",
+      "broadcast": "SN, TVAS2, ABTV",
+      "home": {
+        "abbr": "LAK",
+        "name": "Los Angeles Kings",
+        "nickname": "Kings",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
+        "record": "10-12-2",
+        "score": ""
+      },
+      "away": {
+        "abbr": "VGK",
+        "name": "Vegas Golden Knights",
+        "nickname": "Golden Knights",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
+        "record": "16-7-5",
+        "score": ""
+      }
+    },
+    {
+      "id": 2026020445,
+      "date": "2026-12-02",
+      "status": "Wed, Dec 2 \u00b7 7:30 PM",
+      "live": false,
+      "completed": false,
+      "exhibition": false,
+      "venue": "Centre Bell",
+      "broadcast": "TNT, truTV, HBO MAX",
+      "home": {
+        "abbr": "MTL",
+        "name": "Montr\u00e9al Canadiens",
+        "nickname": "Canadiens",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
+        "record": "14-9-4",
+        "score": ""
+      },
+      "away": {
+        "abbr": "TBL",
+        "name": "Tampa Bay Lightning",
+        "nickname": "Lightning",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg",
+        "record": "16-8-2",
+        "score": ""
+      }
+    },
+    {
+      "id": 2026020446,
+      "date": "2026-12-02",
+      "status": "Wed, Dec 2 \u00b7 8:00 PM",
+      "live": false,
+      "completed": false,
+      "exhibition": false,
+      "venue": "Enterprise Center",
+      "broadcast": "BN+, STLNHL, SN-PIT",
+      "home": {
+        "abbr": "STL",
+        "name": "St. Louis Blues",
+        "nickname": "Blues",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/STL_light.svg",
+        "record": "14-10-3",
+        "score": ""
+      },
+      "away": {
+        "abbr": "PIT",
+        "name": "Pittsburgh Penguins",
+        "nickname": "Penguins",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg",
+        "record": "9-15-2",
+        "score": ""
+      }
+    },
+    {
+      "id": 2026020447,
+      "date": "2026-12-02",
+      "status": "Wed, Dec 2 \u00b7 9:30 PM",
+      "live": false,
+      "completed": false,
+      "exhibition": false,
+      "venue": "Delta Center",
+      "broadcast": "TSN3, Mammoth+, Utah16",
+      "home": {
+        "abbr": "UTA",
+        "name": "Utah Mammoth",
+        "nickname": "Mammoth",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg",
+        "record": "14-11-3",
+        "score": ""
+      },
+      "away": {
+        "abbr": "WPG",
+        "name": "Winnipeg Jets",
+        "nickname": "Jets",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg",
+        "record": "14-10-4",
+        "score": ""
+      }
+    },
+    {
+      "id": 2026020448,
+      "date": "2026-12-03",
+      "status": "Thu, Dec 3 \u00b7 7:00 PM",
+      "live": false,
+      "completed": false,
+      "exhibition": false,
+      "venue": "Scotiabank Arena",
+      "broadcast": "TVAS, TSN4, SCRIPPS",
+      "home": {
+        "abbr": "TOR",
+        "name": "Toronto Maple Leafs",
+        "nickname": "Maple Leafs",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg",
+        "record": "10-14-4",
+        "score": ""
+      },
+      "away": {
+        "abbr": "FLA",
+        "name": "Florida Panthers",
+        "nickname": "Panthers",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg",
+        "record": "15-9-3",
+        "score": ""
+      }
+    },
+    {
+      "id": 2026020449,
+      "date": "2026-12-03",
+      "status": "Thu, Dec 3 \u00b7 7:00 PM",
+      "live": false,
+      "completed": false,
+      "exhibition": false,
+      "venue": "Canadian Tire Centre",
+      "broadcast": "MSGSN, TSN5, RDS",
+      "home": {
+        "abbr": "OTT",
+        "name": "Ottawa Senators",
+        "nickname": "Senators",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg",
+        "record": "17-8-3",
+        "score": ""
+      },
+      "away": {
+        "abbr": "NJD",
+        "name": "New Jersey Devils",
+        "nickname": "Devils",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg",
+        "record": "19-8-0",
+        "score": ""
+      }
+    },
+    {
+      "id": 2026020450,
+      "date": "2026-12-03",
+      "status": "Thu, Dec 3 \u00b7 7:00 PM",
+      "live": false,
+      "completed": false,
+      "exhibition": false,
+      "venue": "Little Caesars Arena",
+      "broadcast": "DSN, ALT, KTVD",
+      "home": {
+        "abbr": "DET",
+        "name": "Detroit Red Wings",
+        "nickname": "Red Wings",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
+        "record": "10-13-3",
+        "score": ""
+      },
+      "away": {
+        "abbr": "COL",
+        "name": "Colorado Avalanche",
+        "nickname": "Avalanche",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
+        "record": "16-7-3",
+        "score": ""
+      }
+    },
+    {
+      "id": 2026020451,
+      "date": "2026-12-03",
+      "status": "Thu, Dec 3 \u00b7 7:00 PM",
+      "live": false,
+      "completed": false,
+      "exhibition": false,
+      "venue": "Madison Square Garden",
+      "broadcast": "MSG, NBCSCA",
+      "home": {
+        "abbr": "NYR",
+        "name": "NY Rangers",
+        "nickname": "Rangers",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
+        "record": "14-11-1",
+        "score": ""
+      },
+      "away": {
+        "abbr": "SJS",
+        "name": "San Jose Sharks",
+        "nickname": "Sharks",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
+        "record": "12-15-2",
+        "score": ""
+      }
+    },
+    {
+      "id": 2026020452,
+      "date": "2026-12-03",
+      "status": "Thu, Dec 3 \u00b7 7:30 PM",
+      "live": false,
+      "completed": false,
+      "exhibition": false,
+      "venue": "Xfinity Mobile Arena",
+      "broadcast": "ESPN+, HULU, Disney+",
+      "home": {
+        "abbr": "PHI",
+        "name": "Philadelphia Flyers",
+        "nickname": "Flyers",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
+        "record": "10-13-6",
+        "score": ""
+      },
+      "away": {
+        "abbr": "NYI",
+        "name": "NY Islanders",
+        "nickname": "Islanders",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg",
+        "record": "13-8-5",
+        "score": ""
+      }
+    },
+    {
+      "id": 2026020453,
+      "date": "2026-12-03",
+      "status": "Thu, Dec 3 \u00b7 7:00 PM",
+      "live": false,
+      "completed": false,
+      "exhibition": false,
+      "venue": "Lenovo Center",
+      "broadcast": "CBJHN, CBJNHL, HHN",
+      "home": {
+        "abbr": "CAR",
+        "name": "Carolina Hurricanes",
+        "nickname": "Hurricanes",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg",
+        "record": "20-3-3",
+        "score": ""
+      },
+      "away": {
+        "abbr": "CBJ",
+        "name": "Columbus Blue Jackets",
+        "nickname": "Blue Jackets",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg",
+        "record": "9-14-1",
+        "score": ""
+      }
+    },
+    {
+      "id": 2026020454,
+      "date": "2026-12-03",
+      "status": "Thu, Dec 3 \u00b7 8:00 PM",
+      "live": false,
+      "completed": false,
+      "exhibition": false,
+      "venue": "Bridgestone Arena",
+      "broadcast": "CHSN, SCRIPPS",
+      "home": {
+        "abbr": "NSH",
+        "name": "Nashville Predators",
+        "nickname": "Predators",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg",
+        "record": "14-6-6",
+        "score": ""
+      },
+      "away": {
+        "abbr": "CHI",
+        "name": "Chicago Blackhawks",
+        "nickname": "Blackhawks",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg",
+        "record": "11-14-2",
+        "score": ""
+      }
+    },
+    {
+      "id": 2026020455,
+      "date": "2026-12-03",
+      "status": "Thu, Dec 3 \u00b7 8:00 PM",
+      "live": false,
+      "completed": false,
+      "exhibition": false,
+      "venue": "Scotiabank Saddledome",
+      "broadcast": "SN1, MSG-B",
+      "home": {
+        "abbr": "CGY",
+        "name": "Calgary Flames",
+        "nickname": "Flames",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg",
+        "record": "11-15-2",
+        "score": ""
+      },
+      "away": {
+        "abbr": "BUF",
+        "name": "Buffalo Sabres",
+        "nickname": "Sabres",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg",
+        "record": "11-11-4",
+        "score": ""
+      }
+    },
+    {
+      "id": 2026020456,
+      "date": "2026-12-03",
+      "status": "Thu, Dec 3 \u00b7 8:00 PM",
+      "live": false,
+      "completed": false,
+      "exhibition": false,
+      "venue": "Rogers Place",
+      "broadcast": "SN, TVAS2, MNMT2",
+      "home": {
+        "abbr": "EDM",
+        "name": "Edmonton Oilers",
+        "nickname": "Oilers",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg",
+        "record": "18-7-4",
+        "score": ""
+      },
+      "away": {
+        "abbr": "WSH",
+        "name": "Washington Capitals",
+        "nickname": "Capitals",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg",
+        "record": "12-12-0",
+        "score": ""
+      }
+    },
+    {
+      "id": 2026020457,
+      "date": "2026-12-03",
+      "status": "Thu, Dec 3 \u00b7 10:00 PM",
+      "live": false,
+      "completed": false,
+      "exhibition": false,
+      "venue": "Climate Pledge Arena",
+      "broadcast": "ESPN+, HULU, Disney+",
+      "home": {
+        "abbr": "SEA",
+        "name": "Seattle Kraken",
+        "nickname": "Kraken",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg",
+        "record": "12-10-2",
+        "score": ""
+      },
+      "away": {
+        "abbr": "DAL",
+        "name": "Dallas Stars",
+        "nickname": "Stars",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg",
+        "record": "16-8-2",
+        "score": ""
+      }
+    },
+    {
+      "id": 2026020458,
+      "date": "2026-12-03",
+      "status": "Thu, Dec 3 \u00b7 10:00 PM",
+      "live": false,
+      "completed": false,
+      "exhibition": false,
+      "venue": "T-Mobile Arena",
+      "broadcast": "SN360, Mammoth+, Utah16",
+      "home": {
+        "abbr": "VGK",
+        "name": "Vegas Golden Knights",
+        "nickname": "Golden Knights",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
+        "record": "16-7-5",
+        "score": ""
+      },
+      "away": {
+        "abbr": "UTA",
+        "name": "Utah Mammoth",
+        "nickname": "Mammoth",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg",
+        "record": "14-11-3",
+        "score": ""
+      }
+    },
+    {
+      "id": 2026020459,
+      "date": "2026-12-03",
+      "status": "Thu, Dec 3 \u00b7 10:00 PM",
+      "live": false,
+      "completed": false,
+      "exhibition": false,
+      "venue": "Crypto.com Arena",
+      "broadcast": "ABTV, Wild+, MINNHL",
+      "home": {
+        "abbr": "LAK",
+        "name": "Los Angeles Kings",
+        "nickname": "Kings",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
+        "record": "10-12-2",
+        "score": ""
+      },
+      "away": {
+        "abbr": "MIN",
+        "name": "Minnesota Wild",
+        "nickname": "Wild",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg",
+        "record": "18-5-6",
+        "score": ""
+      }
+    },
+    {
+      "id": 2026020460,
+      "date": "2026-12-04",
+      "status": "Fri, Dec 4 \u00b7 7:00 PM",
+      "live": false,
+      "completed": false,
+      "exhibition": false,
+      "venue": "UBS Arena",
+      "broadcast": "TVAS, NBCSCA, MSGSN",
+      "home": {
+        "abbr": "NYI",
+        "name": "NY Islanders",
+        "nickname": "Islanders",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg",
+        "record": "13-8-5",
+        "score": ""
+      },
+      "away": {
+        "abbr": "SJS",
+        "name": "San Jose Sharks",
+        "nickname": "Sharks",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
+        "record": "12-15-2",
+        "score": ""
+      }
+    },
+    {
+      "id": 2026020461,
+      "date": "2026-12-04",
+      "status": "Fri, Dec 4 \u00b7 8:00 PM",
+      "live": false,
+      "completed": false,
+      "exhibition": false,
+      "venue": "Enterprise Center",
+      "broadcast": "NHLN, CHSN, BN+",
+      "home": {
+        "abbr": "STL",
+        "name": "St. Louis Blues",
+        "nickname": "Blues",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/STL_light.svg",
+        "record": "14-10-3",
+        "score": ""
+      },
+      "away": {
+        "abbr": "CHI",
+        "name": "Chicago Blackhawks",
+        "nickname": "Blackhawks",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg",
+        "record": "11-14-2",
+        "score": ""
+      }
+    },
+    {
+      "id": 2026020462,
+      "date": "2026-12-04",
+      "status": "Fri, Dec 4 \u00b7 9:00 PM",
+      "live": false,
+      "completed": false,
+      "exhibition": false,
+      "venue": "Rogers Arena",
+      "broadcast": "SN, TVAS, MSG-B",
+      "home": {
+        "abbr": "VAN",
+        "name": "Vancouver Canucks",
+        "nickname": "Canucks",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg",
+        "record": "6-21-2",
+        "score": ""
+      },
+      "away": {
+        "abbr": "BUF",
+        "name": "Buffalo Sabres",
+        "nickname": "Sabres",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg",
+        "record": "11-11-4",
+        "score": ""
+      }
+    },
+    {
+      "id": 2026020463,
+      "date": "2026-12-04",
+      "status": "Fri, Dec 4 \u00b7 10:00 PM",
+      "live": false,
+      "completed": false,
+      "exhibition": false,
+      "venue": "Honda Center",
+      "broadcast": "Prime Video, KING, KONG",
+      "home": {
+        "abbr": "ANA",
+        "name": "Anaheim Ducks",
+        "nickname": "Ducks",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg",
+        "record": "12-15-1",
+        "score": ""
+      },
+      "away": {
+        "abbr": "SEA",
+        "name": "Seattle Kraken",
+        "nickname": "Kraken",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg",
+        "record": "12-10-2",
+        "score": ""
+      }
+    },
+    {
+      "id": 2026020464,
+      "date": "2026-12-05",
+      "status": "Sat, Dec 5 \u00b7 1:00 PM",
+      "live": false,
+      "completed": false,
+      "exhibition": false,
+      "venue": "TD Garden",
+      "broadcast": "SN1, DSN, NESN",
+      "home": {
+        "abbr": "BOS",
+        "name": "Boston Bruins",
+        "nickname": "Bruins",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg",
+        "record": "16-9-1",
+        "score": ""
+      },
+      "away": {
+        "abbr": "DET",
+        "name": "Detroit Red Wings",
+        "nickname": "Red Wings",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
+        "record": "10-13-3",
+        "score": ""
+      }
+    },
+    {
+      "id": 2026020465,
+      "date": "2026-12-05",
+      "status": "Sat, Dec 5 \u00b7 1:00 PM",
+      "live": false,
+      "completed": false,
+      "exhibition": false,
+      "venue": "Centre Bell",
+      "broadcast": "SCRIPPS, TSN2, RDS",
+      "home": {
+        "abbr": "MTL",
+        "name": "Montr\u00e9al Canadiens",
+        "nickname": "Canadiens",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
+        "record": "14-9-4",
+        "score": ""
+      },
+      "away": {
+        "abbr": "FLA",
+        "name": "Florida Panthers",
+        "nickname": "Panthers",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg",
+        "record": "15-9-3",
+        "score": ""
+      }
+    },
+    {
+      "id": 2026020466,
+      "date": "2026-12-05",
+      "status": "Sat, Dec 5 \u00b7 2:00 PM",
+      "live": false,
+      "completed": false,
+      "exhibition": false,
+      "venue": "Bridgestone Arena",
+      "broadcast": "SCRIPPS, CBJHN, CBJNHL",
+      "home": {
+        "abbr": "NSH",
+        "name": "Nashville Predators",
+        "nickname": "Predators",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg",
+        "record": "14-6-6",
+        "score": ""
+      },
+      "away": {
+        "abbr": "CBJ",
+        "name": "Columbus Blue Jackets",
+        "nickname": "Blue Jackets",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg",
+        "record": "9-14-1",
+        "score": ""
+      }
+    },
+    {
+      "id": 2026020467,
+      "date": "2026-12-05",
+      "status": "Sat, Dec 5 \u00b7 3:00 PM",
+      "live": false,
+      "completed": false,
+      "exhibition": false,
+      "venue": "PPG Paints Arena",
+      "broadcast": "MSGSN, SN-PIT",
+      "home": {
+        "abbr": "PIT",
+        "name": "Pittsburgh Penguins",
+        "nickname": "Penguins",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg",
+        "record": "9-15-2",
+        "score": ""
+      },
+      "away": {
+        "abbr": "NJD",
+        "name": "New Jersey Devils",
+        "nickname": "Devils",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg",
+        "record": "19-8-0",
+        "score": ""
+      }
+    },
+    {
+      "id": 2026020468,
+      "date": "2026-12-05",
+      "status": "Sat, Dec 5 \u00b7 3:30 PM",
+      "live": false,
+      "completed": false,
+      "exhibition": false,
+      "venue": "Scotiabank Saddledome",
+      "broadcast": "SN, TVAS, MNMT",
+      "home": {
+        "abbr": "CGY",
+        "name": "Calgary Flames",
+        "nickname": "Flames",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg",
+        "record": "11-15-2",
+        "score": ""
+      },
+      "away": {
+        "abbr": "WSH",
+        "name": "Washington Capitals",
+        "nickname": "Capitals",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg",
+        "record": "12-12-0",
+        "score": ""
+      }
+    },
+    {
+      "id": 2026020469,
+      "date": "2026-12-05",
+      "status": "Sat, Dec 5 \u00b7 7:00 PM",
+      "live": false,
+      "completed": false,
+      "exhibition": false,
+      "venue": "Canadian Tire Centre",
+      "broadcast": "SN1, TVAS, The Spot",
+      "home": {
+        "abbr": "OTT",
+        "name": "Ottawa Senators",
+        "nickname": "Senators",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg",
+        "record": "17-8-3",
+        "score": ""
+      },
+      "away": {
+        "abbr": "TBL",
+        "name": "Tampa Bay Lightning",
+        "nickname": "Lightning",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg",
+        "record": "16-8-2",
+        "score": ""
+      }
+    },
+    {
+      "id": 2026020470,
+      "date": "2026-12-05",
+      "status": "Sat, Dec 5 \u00b7 7:00 PM",
+      "live": false,
+      "completed": false,
+      "exhibition": false,
+      "venue": "Madison Square Garden",
+      "broadcast": "MSG, ALT",
+      "home": {
+        "abbr": "NYR",
+        "name": "NY Rangers",
+        "nickname": "Rangers",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
+        "record": "14-11-1",
+        "score": ""
+      },
+      "away": {
+        "abbr": "COL",
+        "name": "Colorado Avalanche",
+        "nickname": "Avalanche",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
+        "record": "16-7-3",
+        "score": ""
+      }
+    },
+    {
+      "id": 2026020471,
+      "date": "2026-12-05",
+      "status": "Sat, Dec 5 \u00b7 7:00 PM",
+      "live": false,
+      "completed": false,
+      "exhibition": false,
+      "venue": "Lenovo Center",
+      "broadcast": "SN, HHN, WRAL",
+      "home": {
+        "abbr": "CAR",
+        "name": "Carolina Hurricanes",
+        "nickname": "Hurricanes",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg",
+        "record": "20-3-3",
+        "score": ""
+      },
+      "away": {
+        "abbr": "TOR",
+        "name": "Toronto Maple Leafs",
+        "nickname": "Maple Leafs",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg",
+        "record": "10-14-4",
+        "score": ""
+      }
+    },
+    {
+      "id": 2026020472,
+      "date": "2026-12-05",
+      "status": "Sat, Dec 5 \u00b7 7:00 PM",
+      "live": false,
+      "completed": false,
+      "exhibition": false,
+      "venue": "T-Mobile Arena",
+      "broadcast": "SNW, NHLN, SCRIPPS",
+      "home": {
+        "abbr": "VGK",
+        "name": "Vegas Golden Knights",
+        "nickname": "Golden Knights",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
+        "record": "16-7-5",
+        "score": ""
+      },
+      "away": {
+        "abbr": "WPG",
+        "name": "Winnipeg Jets",
+        "nickname": "Jets",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg",
+        "record": "14-10-4",
+        "score": ""
+      }
+    },
+    {
+      "id": 2026020473,
+      "date": "2026-12-05",
+      "status": "Sat, Dec 5 \u00b7 8:00 PM",
+      "live": false,
+      "completed": false,
+      "exhibition": false,
+      "venue": "Grand Casino Arena",
+      "broadcast": "NBCSP, Wild+, MINNHL",
+      "home": {
+        "abbr": "MIN",
+        "name": "Minnesota Wild",
+        "nickname": "Wild",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg",
+        "record": "18-5-6",
+        "score": ""
+      },
+      "away": {
+        "abbr": "PHI",
+        "name": "Philadelphia Flyers",
+        "nickname": "Flyers",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
+        "record": "10-13-6",
+        "score": ""
+      }
+    },
+    {
+      "id": 2026020474,
+      "date": "2026-12-05",
+      "status": "Sat, Dec 5 \u00b7 10:00 PM",
+      "live": false,
+      "completed": false,
+      "exhibition": false,
+      "venue": "Crypto.com Arena",
+      "broadcast": "ABTV, Mammoth+, Utah16",
+      "home": {
+        "abbr": "LAK",
+        "name": "Los Angeles Kings",
+        "nickname": "Kings",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
+        "record": "10-12-2",
+        "score": ""
+      },
+      "away": {
+        "abbr": "UTA",
+        "name": "Utah Mammoth",
+        "nickname": "Mammoth",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg",
+        "record": "14-11-3",
+        "score": ""
+      }
+    },
+    {
+      "id": 2026020475,
+      "date": "2026-12-05",
+      "status": "Sat, Dec 5 \u00b7 10:00 PM",
+      "live": false,
+      "completed": false,
+      "exhibition": false,
+      "venue": "Rogers Arena",
+      "broadcast": "SN, TVAS, Prime Video",
+      "home": {
+        "abbr": "VAN",
+        "name": "Vancouver Canucks",
+        "nickname": "Canucks",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg",
+        "record": "6-21-2",
+        "score": ""
+      },
+      "away": {
+        "abbr": "DAL",
+        "name": "Dallas Stars",
+        "nickname": "Stars",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg",
+        "record": "16-8-2",
+        "score": ""
+      }
+    },
+    {
+      "id": 2026020476,
+      "date": "2026-12-06",
+      "status": "Sun, Dec 6 \u00b7 3:00 PM",
+      "live": false,
+      "completed": false,
+      "exhibition": false,
+      "venue": "PPG Paints Arena",
+      "broadcast": "NHLN, SN1, TVAS",
+      "home": {
+        "abbr": "PIT",
+        "name": "Pittsburgh Penguins",
+        "nickname": "Penguins",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg",
+        "record": "9-15-2",
+        "score": ""
+      },
+      "away": {
+        "abbr": "SJS",
+        "name": "San Jose Sharks",
+        "nickname": "Sharks",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
+        "record": "12-15-2",
+        "score": ""
+      }
+    },
+    {
+      "id": 2026020477,
+      "date": "2026-12-06",
+      "status": "Sun, Dec 6 \u00b7 5:00 PM",
+      "live": false,
+      "completed": false,
+      "exhibition": false,
+      "venue": "Enterprise Center",
+      "broadcast": "SN+, BN+, STLNHL",
+      "home": {
+        "abbr": "STL",
+        "name": "St. Louis Blues",
+        "nickname": "Blues",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/STL_light.svg",
+        "record": "14-10-3",
+        "score": ""
+      },
+      "away": {
+        "abbr": "NSH",
+        "name": "Nashville Predators",
+        "nickname": "Predators",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg",
+        "record": "14-6-6",
+        "score": ""
+      }
+    },
+    {
+      "id": 2026020478,
+      "date": "2026-12-06",
+      "status": "Sun, Dec 6 \u00b7 7:00 PM",
+      "live": false,
+      "completed": false,
+      "exhibition": false,
+      "venue": "Centre Bell",
+      "broadcast": "TVAS, TSN5, TSN2",
+      "home": {
+        "abbr": "MTL",
+        "name": "Montr\u00e9al Canadiens",
+        "nickname": "Canadiens",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
+        "record": "14-9-4",
+        "score": ""
+      },
+      "away": {
+        "abbr": "OTT",
+        "name": "Ottawa Senators",
+        "nickname": "Senators",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg",
+        "record": "17-8-3",
+        "score": ""
+      }
+    },
+    {
+      "id": 2026020479,
+      "date": "2026-12-06",
+      "status": "Sun, Dec 6 \u00b7 7:00 PM",
+      "live": false,
+      "completed": false,
+      "exhibition": false,
+      "venue": "United Center",
+      "broadcast": "SN, CHSN",
+      "home": {
+        "abbr": "CHI",
+        "name": "Chicago Blackhawks",
+        "nickname": "Blackhawks",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg",
+        "record": "11-14-2",
+        "score": ""
+      },
+      "away": {
+        "abbr": "EDM",
+        "name": "Edmonton Oilers",
+        "nickname": "Oilers",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg",
+        "record": "18-7-4",
+        "score": ""
+      }
+    },
+    {
+      "id": 2026020480,
+      "date": "2026-12-06",
+      "status": "Sun, Dec 6 \u00b7 8:00 PM",
+      "live": false,
+      "completed": false,
+      "exhibition": false,
+      "venue": "Honda Center",
+      "broadcast": "TSN3, Prime Video",
+      "home": {
+        "abbr": "ANA",
+        "name": "Anaheim Ducks",
+        "nickname": "Ducks",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg",
+        "record": "12-15-1",
+        "score": ""
+      },
+      "away": {
+        "abbr": "WPG",
+        "name": "Winnipeg Jets",
+        "nickname": "Jets",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg",
+        "record": "14-10-4",
+        "score": ""
+      }
+    },
+    {
+      "id": 2026020481,
+      "date": "2026-12-06",
+      "status": "Sun, Dec 6 \u00b7 8:00 PM",
+      "live": false,
+      "completed": false,
+      "exhibition": false,
+      "venue": "Climate Pledge Arena",
+      "broadcast": "NHLN, SN+, Prime Video",
+      "home": {
+        "abbr": "SEA",
+        "name": "Seattle Kraken",
+        "nickname": "Kraken",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg",
+        "record": "12-10-2",
+        "score": ""
+      },
+      "away": {
+        "abbr": "BUF",
+        "name": "Buffalo Sabres",
+        "nickname": "Sabres",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg",
+        "record": "11-11-4",
+        "score": ""
+      }
+    }
+  ],
+  "lastWeek": [
     {
       "id": 2026020378,
       "date": "2026-11-23",
@@ -5680,1324 +7034,6 @@
         "record": "6-21-2",
         "score": 3,
         "winner": false
-      }
-    }
-  ],
-  "lastWeek": [
-    {
-      "id": 2026020331,
-      "date": "2026-11-16",
-      "status": "Final",
-      "live": false,
-      "completed": true,
-      "exhibition": false,
-      "venue": "Madison Square Garden",
-      "broadcast": "TNT, truTV, HBO MAX",
-      "home": {
-        "abbr": "NYR",
-        "name": "NY Rangers",
-        "nickname": "Rangers",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
-        "record": "14-11-1",
-        "score": 3,
-        "winner": true
-      },
-      "away": {
-        "abbr": "MTL",
-        "name": "Montr\u00e9al Canadiens",
-        "nickname": "Canadiens",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
-        "record": "14-9-4",
-        "score": 1,
-        "winner": false
-      }
-    },
-    {
-      "id": 2026020332,
-      "date": "2026-11-16",
-      "status": "Final",
-      "live": false,
-      "completed": true,
-      "exhibition": false,
-      "venue": "Delta Center",
-      "broadcast": "SN+, Mammoth+, Utah16",
-      "home": {
-        "abbr": "UTA",
-        "name": "Utah Mammoth",
-        "nickname": "Mammoth",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg",
-        "record": "14-11-3",
-        "score": 2,
-        "winner": false
-      },
-      "away": {
-        "abbr": "VAN",
-        "name": "Vancouver Canucks",
-        "nickname": "Canucks",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg",
-        "record": "6-21-2",
-        "score": 3,
-        "winner": true
-      }
-    },
-    {
-      "id": 2026020333,
-      "date": "2026-11-17",
-      "status": "Final",
-      "live": false,
-      "completed": true,
-      "exhibition": false,
-      "venue": "TD Garden",
-      "broadcast": "ABTV, NESN",
-      "home": {
-        "abbr": "BOS",
-        "name": "Boston Bruins",
-        "nickname": "Bruins",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg",
-        "record": "16-9-1",
-        "score": 0,
-        "winner": false
-      },
-      "away": {
-        "abbr": "LAK",
-        "name": "Los Angeles Kings",
-        "nickname": "Kings",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
-        "record": "10-12-2",
-        "score": 3,
-        "winner": true
-      }
-    },
-    {
-      "id": 2026020334,
-      "date": "2026-11-17",
-      "status": "Final",
-      "live": false,
-      "completed": true,
-      "exhibition": false,
-      "venue": "Benchmark International Arena",
-      "broadcast": "ESPN+, HULU, Disney+",
-      "home": {
-        "abbr": "TBL",
-        "name": "Tampa Bay Lightning",
-        "nickname": "Lightning",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg",
-        "record": "16-8-2",
-        "score": 5,
-        "winner": true
-      },
-      "away": {
-        "abbr": "WSH",
-        "name": "Washington Capitals",
-        "nickname": "Capitals",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg",
-        "record": "12-12-0",
-        "score": 2,
-        "winner": false
-      }
-    },
-    {
-      "id": 2026020335,
-      "date": "2026-11-17",
-      "status": "Final",
-      "live": false,
-      "completed": true,
-      "exhibition": false,
-      "venue": "Amerant Bank Arena",
-      "broadcast": "SN, TVAS, SCRIPPS",
-      "home": {
-        "abbr": "FLA",
-        "name": "Florida Panthers",
-        "nickname": "Panthers",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg",
-        "record": "15-9-3",
-        "score": 2,
-        "winner": false
-      },
-      "away": {
-        "abbr": "EDM",
-        "name": "Edmonton Oilers",
-        "nickname": "Oilers",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg",
-        "record": "18-7-4",
-        "score": 5,
-        "winner": true
-      }
-    },
-    {
-      "id": 2026020336,
-      "date": "2026-11-17",
-      "status": "Final",
-      "live": false,
-      "completed": true,
-      "exhibition": false,
-      "venue": "UBS Arena",
-      "broadcast": "MSGSN, CBJHN, CBJNHL",
-      "home": {
-        "abbr": "NYI",
-        "name": "NY Islanders",
-        "nickname": "Islanders",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg",
-        "record": "13-8-5",
-        "score": 5,
-        "winner": true
-      },
-      "away": {
-        "abbr": "CBJ",
-        "name": "Columbus Blue Jackets",
-        "nickname": "Blue Jackets",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg",
-        "record": "9-14-1",
-        "score": 1,
-        "winner": false
-      }
-    },
-    {
-      "id": 2026020337,
-      "date": "2026-11-17",
-      "status": "Final",
-      "live": false,
-      "completed": true,
-      "exhibition": false,
-      "venue": "Xfinity Mobile Arena",
-      "broadcast": "NBCSP, MSG-B",
-      "home": {
-        "abbr": "PHI",
-        "name": "Philadelphia Flyers",
-        "nickname": "Flyers",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
-        "record": "10-13-6",
-        "score": 4,
-        "winner": true
-      },
-      "away": {
-        "abbr": "BUF",
-        "name": "Buffalo Sabres",
-        "nickname": "Sabres",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg",
-        "record": "11-11-4",
-        "score": 3,
-        "winner": false
-      }
-    },
-    {
-      "id": 2026020338,
-      "date": "2026-11-17",
-      "status": "Final",
-      "live": false,
-      "completed": true,
-      "exhibition": false,
-      "venue": "United Center",
-      "broadcast": "TNT, HBO MAX, TSN4",
-      "home": {
-        "abbr": "CHI",
-        "name": "Chicago Blackhawks",
-        "nickname": "Blackhawks",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg",
-        "record": "11-14-2",
-        "score": 6,
-        "winner": true
-      },
-      "away": {
-        "abbr": "TOR",
-        "name": "Toronto Maple Leafs",
-        "nickname": "Maple Leafs",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg",
-        "record": "10-14-4",
-        "score": 3,
-        "winner": false
-      }
-    },
-    {
-      "id": 2026020339,
-      "date": "2026-11-17",
-      "status": "Final",
-      "live": false,
-      "completed": true,
-      "exhibition": false,
-      "venue": "Enterprise Center",
-      "broadcast": "BN+, STLNHL, Prime Video",
-      "home": {
-        "abbr": "STL",
-        "name": "St. Louis Blues",
-        "nickname": "Blues",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/STL_light.svg",
-        "record": "14-10-3",
-        "score": 8,
-        "winner": true
-      },
-      "away": {
-        "abbr": "ANA",
-        "name": "Anaheim Ducks",
-        "nickname": "Ducks",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg",
-        "record": "12-15-1",
-        "score": 6,
-        "winner": false
-      }
-    },
-    {
-      "id": 2026020340,
-      "date": "2026-11-17",
-      "status": "Final",
-      "live": false,
-      "completed": true,
-      "exhibition": false,
-      "venue": "Grand Casino Arena",
-      "broadcast": "SCRIPPS, Wild+, MINNHL",
-      "home": {
-        "abbr": "MIN",
-        "name": "Minnesota Wild",
-        "nickname": "Wild",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg",
-        "record": "18-5-6",
-        "score": 7,
-        "winner": true
-      },
-      "away": {
-        "abbr": "NSH",
-        "name": "Nashville Predators",
-        "nickname": "Predators",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg",
-        "record": "14-6-6",
-        "score": 3,
-        "winner": false
-      }
-    },
-    {
-      "id": 2026020341,
-      "date": "2026-11-17",
-      "status": "Final",
-      "live": false,
-      "completed": true,
-      "exhibition": false,
-      "venue": "Canada Life Centre",
-      "broadcast": "TSN3, TSN5, RDS",
-      "home": {
-        "abbr": "WPG",
-        "name": "Winnipeg Jets",
-        "nickname": "Jets",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg",
-        "record": "14-10-4",
-        "score": 1,
-        "winner": false
-      },
-      "away": {
-        "abbr": "OTT",
-        "name": "Ottawa Senators",
-        "nickname": "Senators",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg",
-        "record": "17-8-3",
-        "score": 2,
-        "winner": true
-      }
-    },
-    {
-      "id": 2026020342,
-      "date": "2026-11-17",
-      "status": "Final/OT",
-      "live": false,
-      "completed": true,
-      "exhibition": false,
-      "venue": "T-Mobile Arena",
-      "broadcast": "TNT, truTV, HBO MAX",
-      "home": {
-        "abbr": "VGK",
-        "name": "Vegas Golden Knights",
-        "nickname": "Golden Knights",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
-        "record": "16-7-5",
-        "score": 3,
-        "winner": false
-      },
-      "away": {
-        "abbr": "DAL",
-        "name": "Dallas Stars",
-        "nickname": "Stars",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg",
-        "record": "16-8-2",
-        "score": 4,
-        "winner": true
-      }
-    },
-    {
-      "id": 2026020343,
-      "date": "2026-11-17",
-      "status": "Final",
-      "live": false,
-      "completed": true,
-      "exhibition": false,
-      "venue": "SAP Center at San Jose",
-      "broadcast": "SN, NBCSCA",
-      "home": {
-        "abbr": "SJS",
-        "name": "San Jose Sharks",
-        "nickname": "Sharks",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
-        "record": "12-15-2",
-        "score": 2,
-        "winner": false
-      },
-      "away": {
-        "abbr": "CGY",
-        "name": "Calgary Flames",
-        "nickname": "Flames",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg",
-        "record": "11-15-2",
-        "score": 5,
-        "winner": true
-      }
-    },
-    {
-      "id": 2026020344,
-      "date": "2026-11-18",
-      "status": "Final",
-      "live": false,
-      "completed": true,
-      "exhibition": false,
-      "venue": "Little Caesars Arena",
-      "broadcast": "TNT, HBO MAX",
-      "home": {
-        "abbr": "DET",
-        "name": "Detroit Red Wings",
-        "nickname": "Red Wings",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
-        "record": "10-13-3",
-        "score": 1,
-        "winner": false
-      },
-      "away": {
-        "abbr": "BOS",
-        "name": "Boston Bruins",
-        "nickname": "Bruins",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg",
-        "record": "16-9-1",
-        "score": 4,
-        "winner": true
-      }
-    },
-    {
-      "id": 2026020345,
-      "date": "2026-11-18",
-      "status": "Final",
-      "live": false,
-      "completed": true,
-      "exhibition": false,
-      "venue": "Prudential Center",
-      "broadcast": "Prime, MSGSN",
-      "home": {
-        "abbr": "NJD",
-        "name": "New Jersey Devils",
-        "nickname": "Devils",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg",
-        "record": "19-8-0",
-        "score": 2,
-        "winner": false
-      },
-      "away": {
-        "abbr": "MTL",
-        "name": "Montr\u00e9al Canadiens",
-        "nickname": "Canadiens",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
-        "record": "14-9-4",
-        "score": 3,
-        "winner": true
-      }
-    },
-    {
-      "id": 2026020346,
-      "date": "2026-11-18",
-      "status": "Final",
-      "live": false,
-      "completed": true,
-      "exhibition": false,
-      "venue": "Delta Center",
-      "broadcast": "TNT, HBO MAX, ALT",
-      "home": {
-        "abbr": "UTA",
-        "name": "Utah Mammoth",
-        "nickname": "Mammoth",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg",
-        "record": "14-11-3",
-        "score": 4,
-        "winner": true
-      },
-      "away": {
-        "abbr": "COL",
-        "name": "Colorado Avalanche",
-        "nickname": "Avalanche",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
-        "record": "16-7-3",
-        "score": 1,
-        "winner": false
-      }
-    },
-    {
-      "id": 2026020347,
-      "date": "2026-11-19",
-      "status": "Final/SO",
-      "live": false,
-      "completed": true,
-      "exhibition": false,
-      "venue": "Scotiabank Arena",
-      "broadcast": "SN, ABTV",
-      "home": {
-        "abbr": "TOR",
-        "name": "Toronto Maple Leafs",
-        "nickname": "Maple Leafs",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg",
-        "record": "10-14-4",
-        "score": 3,
-        "winner": false
-      },
-      "away": {
-        "abbr": "LAK",
-        "name": "Los Angeles Kings",
-        "nickname": "Kings",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
-        "record": "10-12-2",
-        "score": 4,
-        "winner": true
-      }
-    },
-    {
-      "id": 2026020348,
-      "date": "2026-11-19",
-      "status": "Final/OT",
-      "live": false,
-      "completed": true,
-      "exhibition": false,
-      "venue": "Canadian Tire Centre",
-      "broadcast": "TSN5, RDS2, NBCSP",
-      "home": {
-        "abbr": "OTT",
-        "name": "Ottawa Senators",
-        "nickname": "Senators",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg",
-        "record": "17-8-3",
-        "score": 5,
-        "winner": false
-      },
-      "away": {
-        "abbr": "PHI",
-        "name": "Philadelphia Flyers",
-        "nickname": "Flyers",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
-        "record": "10-13-6",
-        "score": 6,
-        "winner": true
-      }
-    },
-    {
-      "id": 2026020349,
-      "date": "2026-11-19",
-      "status": "Final",
-      "live": false,
-      "completed": true,
-      "exhibition": false,
-      "venue": "Benchmark International Arena",
-      "broadcast": "ESPN+, HULU, Disney+",
-      "home": {
-        "abbr": "TBL",
-        "name": "Tampa Bay Lightning",
-        "nickname": "Lightning",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg",
-        "record": "16-8-2",
-        "score": 3,
-        "winner": true
-      },
-      "away": {
-        "abbr": "EDM",
-        "name": "Edmonton Oilers",
-        "nickname": "Oilers",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg",
-        "record": "18-7-4",
-        "score": 1,
-        "winner": false
-      }
-    },
-    {
-      "id": 2026020350,
-      "date": "2026-11-19",
-      "status": "Final",
-      "live": false,
-      "completed": true,
-      "exhibition": false,
-      "venue": "PPG Paints Arena",
-      "broadcast": "ABC32, BN+, STLNHL",
-      "home": {
-        "abbr": "PIT",
-        "name": "Pittsburgh Penguins",
-        "nickname": "Penguins",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg",
-        "record": "9-15-2",
-        "score": 2,
-        "winner": false
-      },
-      "away": {
-        "abbr": "STL",
-        "name": "St. Louis Blues",
-        "nickname": "Blues",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/STL_light.svg",
-        "record": "14-10-3",
-        "score": 5,
-        "winner": true
-      }
-    },
-    {
-      "id": 2026020351,
-      "date": "2026-11-19",
-      "status": "Final",
-      "live": false,
-      "completed": true,
-      "exhibition": false,
-      "venue": "Capital One Arena",
-      "broadcast": "MNMT, MSG-B",
-      "home": {
-        "abbr": "WSH",
-        "name": "Washington Capitals",
-        "nickname": "Capitals",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg",
-        "record": "12-12-0",
-        "score": 3,
-        "winner": false
-      },
-      "away": {
-        "abbr": "BUF",
-        "name": "Buffalo Sabres",
-        "nickname": "Sabres",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg",
-        "record": "11-11-4",
-        "score": 6,
-        "winner": true
-      }
-    },
-    {
-      "id": 2026020352,
-      "date": "2026-11-19",
-      "status": "Final/OT",
-      "live": false,
-      "completed": true,
-      "exhibition": false,
-      "venue": "Lenovo Center",
-      "broadcast": "TSN2, RDS, HHN",
-      "home": {
-        "abbr": "CAR",
-        "name": "Carolina Hurricanes",
-        "nickname": "Hurricanes",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg",
-        "record": "20-3-3",
-        "score": 1,
-        "winner": false
-      },
-      "away": {
-        "abbr": "MTL",
-        "name": "Montr\u00e9al Canadiens",
-        "nickname": "Canadiens",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
-        "record": "14-9-4",
-        "score": 2,
-        "winner": true
-      }
-    },
-    {
-      "id": 2026020353,
-      "date": "2026-11-19",
-      "status": "Final",
-      "live": false,
-      "completed": true,
-      "exhibition": false,
-      "venue": "United Center",
-      "broadcast": "CHSN, CBJHN, CBJNHL",
-      "home": {
-        "abbr": "CHI",
-        "name": "Chicago Blackhawks",
-        "nickname": "Blackhawks",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg",
-        "record": "11-14-2",
-        "score": 2,
-        "winner": false
-      },
-      "away": {
-        "abbr": "CBJ",
-        "name": "Columbus Blue Jackets",
-        "nickname": "Blue Jackets",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg",
-        "record": "9-14-1",
-        "score": 4,
-        "winner": true
-      }
-    },
-    {
-      "id": 2026020354,
-      "date": "2026-11-19",
-      "status": "Final/OT",
-      "live": false,
-      "completed": true,
-      "exhibition": false,
-      "venue": "Canada Life Centre",
-      "broadcast": "TSN3, MSGSN",
-      "home": {
-        "abbr": "WPG",
-        "name": "Winnipeg Jets",
-        "nickname": "Jets",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg",
-        "record": "14-10-4",
-        "score": 4,
-        "winner": true
-      },
-      "away": {
-        "abbr": "NYI",
-        "name": "NY Islanders",
-        "nickname": "Islanders",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg",
-        "record": "13-8-5",
-        "score": 3,
-        "winner": false
-      }
-    },
-    {
-      "id": 2026020355,
-      "date": "2026-11-19",
-      "status": "Final",
-      "live": false,
-      "completed": true,
-      "exhibition": false,
-      "venue": "Scotiabank Saddledome",
-      "broadcast": "SN1, Wild+, MINNHL",
-      "home": {
-        "abbr": "CGY",
-        "name": "Calgary Flames",
-        "nickname": "Flames",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg",
-        "record": "11-15-2",
-        "score": 1,
-        "winner": false
-      },
-      "away": {
-        "abbr": "MIN",
-        "name": "Minnesota Wild",
-        "nickname": "Wild",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg",
-        "record": "18-5-6",
-        "score": 4,
-        "winner": true
-      }
-    },
-    {
-      "id": 2026020356,
-      "date": "2026-11-19",
-      "status": "Final",
-      "live": false,
-      "completed": true,
-      "exhibition": false,
-      "venue": "Ball Arena",
-      "broadcast": "TVAS, FOXLA+, Prime Video",
-      "home": {
-        "abbr": "COL",
-        "name": "Colorado Avalanche",
-        "nickname": "Avalanche",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
-        "record": "16-7-3",
-        "score": 4,
-        "winner": true
-      },
-      "away": {
-        "abbr": "ANA",
-        "name": "Anaheim Ducks",
-        "nickname": "Ducks",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg",
-        "record": "12-15-1",
-        "score": 0,
-        "winner": false
-      }
-    },
-    {
-      "id": 2026020357,
-      "date": "2026-11-19",
-      "status": "Final",
-      "live": false,
-      "completed": true,
-      "exhibition": false,
-      "venue": "Climate Pledge Arena",
-      "broadcast": "SNP, Prime Video, KONG",
-      "home": {
-        "abbr": "SEA",
-        "name": "Seattle Kraken",
-        "nickname": "Kraken",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg",
-        "record": "12-10-2",
-        "score": 5,
-        "winner": true
-      },
-      "away": {
-        "abbr": "VAN",
-        "name": "Vancouver Canucks",
-        "nickname": "Canucks",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg",
-        "record": "6-21-2",
-        "score": 1,
-        "winner": false
-      }
-    },
-    {
-      "id": 2026020358,
-      "date": "2026-11-19",
-      "status": "Final/SO",
-      "live": false,
-      "completed": true,
-      "exhibition": false,
-      "venue": "T-Mobile Arena",
-      "broadcast": "ESPN+, HULU, SN",
-      "home": {
-        "abbr": "VGK",
-        "name": "Vegas Golden Knights",
-        "nickname": "Golden Knights",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
-        "record": "16-7-5",
-        "score": 3,
-        "winner": false
-      },
-      "away": {
-        "abbr": "DAL",
-        "name": "Dallas Stars",
-        "nickname": "Stars",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg",
-        "record": "16-8-2",
-        "score": 4,
-        "winner": true
-      }
-    },
-    {
-      "id": 2026020359,
-      "date": "2026-11-21",
-      "status": "Final",
-      "live": false,
-      "completed": true,
-      "exhibition": false,
-      "venue": "Lenovo Center",
-      "broadcast": "SN, NHLN, HHN",
-      "home": {
-        "abbr": "CAR",
-        "name": "Carolina Hurricanes",
-        "nickname": "Hurricanes",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg",
-        "record": "20-3-3",
-        "score": 7,
-        "winner": true
-      },
-      "away": {
-        "abbr": "EDM",
-        "name": "Edmonton Oilers",
-        "nickname": "Oilers",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg",
-        "record": "18-7-4",
-        "score": 4,
-        "winner": false
-      }
-    },
-    {
-      "id": 2026020360,
-      "date": "2026-11-21",
-      "status": "Final/OT",
-      "live": false,
-      "completed": true,
-      "exhibition": false,
-      "venue": "Scotiabank Saddledome",
-      "broadcast": "SN, SN1, CHSN",
-      "home": {
-        "abbr": "CGY",
-        "name": "Calgary Flames",
-        "nickname": "Flames",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg",
-        "record": "11-15-2",
-        "score": 3,
-        "winner": false
-      },
-      "away": {
-        "abbr": "CHI",
-        "name": "Chicago Blackhawks",
-        "nickname": "Blackhawks",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg",
-        "record": "11-14-2",
-        "score": 4,
-        "winner": true
-      }
-    },
-    {
-      "id": 2026020361,
-      "date": "2026-11-21",
-      "status": "Final",
-      "live": false,
-      "completed": true,
-      "exhibition": false,
-      "venue": "Amerant Bank Arena",
-      "broadcast": "SCRIPPS, MSG-B",
-      "home": {
-        "abbr": "FLA",
-        "name": "Florida Panthers",
-        "nickname": "Panthers",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg",
-        "record": "15-9-3",
-        "score": 4,
-        "winner": true
-      },
-      "away": {
-        "abbr": "BUF",
-        "name": "Buffalo Sabres",
-        "nickname": "Sabres",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg",
-        "record": "11-11-4",
-        "score": 3,
-        "winner": false
-      }
-    },
-    {
-      "id": 2026020362,
-      "date": "2026-11-21",
-      "status": "Final",
-      "live": false,
-      "completed": true,
-      "exhibition": false,
-      "venue": "Bridgestone Arena",
-      "broadcast": "SCRIPPS, SN-PIT",
-      "home": {
-        "abbr": "NSH",
-        "name": "Nashville Predators",
-        "nickname": "Predators",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg",
-        "record": "14-6-6",
-        "score": 4,
-        "winner": true
-      },
-      "away": {
-        "abbr": "PIT",
-        "name": "Pittsburgh Penguins",
-        "nickname": "Penguins",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg",
-        "record": "9-15-2",
-        "score": 3,
-        "winner": false
-      }
-    },
-    {
-      "id": 2026020363,
-      "date": "2026-11-21",
-      "status": "Final",
-      "live": false,
-      "completed": true,
-      "exhibition": false,
-      "venue": "TD Garden",
-      "broadcast": "MNMT, NESN",
-      "home": {
-        "abbr": "BOS",
-        "name": "Boston Bruins",
-        "nickname": "Bruins",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg",
-        "record": "16-9-1",
-        "score": 7,
-        "winner": true
-      },
-      "away": {
-        "abbr": "WSH",
-        "name": "Washington Capitals",
-        "nickname": "Capitals",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg",
-        "record": "12-12-0",
-        "score": 5,
-        "winner": false
-      }
-    },
-    {
-      "id": 2026020364,
-      "date": "2026-11-21",
-      "status": "Final",
-      "live": false,
-      "completed": true,
-      "exhibition": false,
-      "venue": "Scotiabank Arena",
-      "broadcast": "SN, CBJHN, CBJNHL",
-      "home": {
-        "abbr": "TOR",
-        "name": "Toronto Maple Leafs",
-        "nickname": "Maple Leafs",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg",
-        "record": "10-14-4",
-        "score": 3,
-        "winner": false
-      },
-      "away": {
-        "abbr": "CBJ",
-        "name": "Columbus Blue Jackets",
-        "nickname": "Blue Jackets",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg",
-        "record": "9-14-1",
-        "score": 4,
-        "winner": true
-      }
-    },
-    {
-      "id": 2026020365,
-      "date": "2026-11-21",
-      "status": "Final",
-      "live": false,
-      "completed": true,
-      "exhibition": false,
-      "venue": "Centre Bell",
-      "broadcast": "SNE, NHLN, TVAS",
-      "home": {
-        "abbr": "MTL",
-        "name": "Montr\u00e9al Canadiens",
-        "nickname": "Canadiens",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
-        "record": "14-9-4",
-        "score": 3,
-        "winner": false
-      },
-      "away": {
-        "abbr": "PHI",
-        "name": "Philadelphia Flyers",
-        "nickname": "Flyers",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
-        "record": "10-13-6",
-        "score": 4,
-        "winner": true
-      }
-    },
-    {
-      "id": 2026020366,
-      "date": "2026-11-21",
-      "status": "Final",
-      "live": false,
-      "completed": true,
-      "exhibition": false,
-      "venue": "Canadian Tire Centre",
-      "broadcast": "SN1, TVAS2, ABTV",
-      "home": {
-        "abbr": "OTT",
-        "name": "Ottawa Senators",
-        "nickname": "Senators",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg",
-        "record": "17-8-3",
-        "score": 4,
-        "winner": true
-      },
-      "away": {
-        "abbr": "LAK",
-        "name": "Los Angeles Kings",
-        "nickname": "Kings",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
-        "record": "10-12-2",
-        "score": 2,
-        "winner": false
-      }
-    },
-    {
-      "id": 2026020367,
-      "date": "2026-11-21",
-      "status": "Final",
-      "live": false,
-      "completed": true,
-      "exhibition": false,
-      "venue": "Little Caesars Arena",
-      "broadcast": "MSGSN2, DSN",
-      "home": {
-        "abbr": "DET",
-        "name": "Detroit Red Wings",
-        "nickname": "Red Wings",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
-        "record": "10-13-3",
-        "score": 2,
-        "winner": false
-      },
-      "away": {
-        "abbr": "NYI",
-        "name": "NY Islanders",
-        "nickname": "Islanders",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg",
-        "record": "13-8-5",
-        "score": 3,
-        "winner": true
-      }
-    },
-    {
-      "id": 2026020368,
-      "date": "2026-11-21",
-      "status": "Final",
-      "live": false,
-      "completed": true,
-      "exhibition": false,
-      "venue": "Enterprise Center",
-      "broadcast": "BN+, STLNHL, MSGSN",
-      "home": {
-        "abbr": "STL",
-        "name": "St. Louis Blues",
-        "nickname": "Blues",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/STL_light.svg",
-        "record": "14-10-3",
-        "score": 9,
-        "winner": true
-      },
-      "away": {
-        "abbr": "NJD",
-        "name": "New Jersey Devils",
-        "nickname": "Devils",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg",
-        "record": "19-8-0",
-        "score": 6,
-        "winner": false
-      }
-    },
-    {
-      "id": 2026020369,
-      "date": "2026-11-21",
-      "status": "Final/SO",
-      "live": false,
-      "completed": true,
-      "exhibition": false,
-      "venue": "Canada Life Centre",
-      "broadcast": "SNW, SCRIPPS",
-      "home": {
-        "abbr": "WPG",
-        "name": "Winnipeg Jets",
-        "nickname": "Jets",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg",
-        "record": "14-10-4",
-        "score": 4,
-        "winner": false
-      },
-      "away": {
-        "abbr": "VGK",
-        "name": "Vegas Golden Knights",
-        "nickname": "Golden Knights",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
-        "record": "16-7-5",
-        "score": 5,
-        "winner": true
-      }
-    },
-    {
-      "id": 2026020370,
-      "date": "2026-11-21",
-      "status": "Final",
-      "live": false,
-      "completed": true,
-      "exhibition": false,
-      "venue": "Delta Center",
-      "broadcast": "FOXLA+, Prime Video, Mammoth+",
-      "home": {
-        "abbr": "UTA",
-        "name": "Utah Mammoth",
-        "nickname": "Mammoth",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg",
-        "record": "14-11-3",
-        "score": 3,
-        "winner": true
-      },
-      "away": {
-        "abbr": "ANA",
-        "name": "Anaheim Ducks",
-        "nickname": "Ducks",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg",
-        "record": "12-15-1",
-        "score": 2,
-        "winner": false
-      }
-    },
-    {
-      "id": 2026020371,
-      "date": "2026-11-21",
-      "status": "Final/SO",
-      "live": false,
-      "completed": true,
-      "exhibition": false,
-      "venue": "Rogers Arena",
-      "broadcast": "SN, Wild+, MINNHL",
-      "home": {
-        "abbr": "VAN",
-        "name": "Vancouver Canucks",
-        "nickname": "Canucks",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg",
-        "record": "6-21-2",
-        "score": 4,
-        "winner": true
-      },
-      "away": {
-        "abbr": "MIN",
-        "name": "Minnesota Wild",
-        "nickname": "Wild",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg",
-        "record": "18-5-6",
-        "score": 3,
-        "winner": false
-      }
-    },
-    {
-      "id": 2026020372,
-      "date": "2026-11-21",
-      "status": "Final",
-      "live": false,
-      "completed": true,
-      "exhibition": false,
-      "venue": "SAP Center at San Jose",
-      "broadcast": "Prime Video, KONG, NBCSCA",
-      "home": {
-        "abbr": "SJS",
-        "name": "San Jose Sharks",
-        "nickname": "Sharks",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
-        "record": "12-15-2",
-        "score": 4,
-        "winner": true
-      },
-      "away": {
-        "abbr": "SEA",
-        "name": "Seattle Kraken",
-        "nickname": "Kraken",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg",
-        "record": "12-10-2",
-        "score": 3,
-        "winner": false
-      }
-    },
-    {
-      "id": 2026020373,
-      "date": "2026-11-22",
-      "status": "Final",
-      "live": false,
-      "completed": true,
-      "exhibition": false,
-      "venue": "Madison Square Garden",
-      "broadcast": "NHLN, SN, TVAS",
-      "home": {
-        "abbr": "NYR",
-        "name": "NY Rangers",
-        "nickname": "Rangers",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
-        "record": "14-11-1",
-        "score": 2,
-        "winner": false
-      },
-      "away": {
-        "abbr": "CAR",
-        "name": "Carolina Hurricanes",
-        "nickname": "Hurricanes",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg",
-        "record": "20-3-3",
-        "score": 5,
-        "winner": true
-      }
-    },
-    {
-      "id": 2026020374,
-      "date": "2026-11-22",
-      "status": "Final",
-      "live": false,
-      "completed": true,
-      "exhibition": false,
-      "venue": "Benchmark International Arena",
-      "broadcast": "SN, NHLN, TVAS",
-      "home": {
-        "abbr": "TBL",
-        "name": "Tampa Bay Lightning",
-        "nickname": "Lightning",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg",
-        "record": "16-8-2",
-        "score": 2,
-        "winner": false
-      },
-      "away": {
-        "abbr": "BUF",
-        "name": "Buffalo Sabres",
-        "nickname": "Sabres",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg",
-        "record": "11-11-4",
-        "score": 6,
-        "winner": true
-      }
-    },
-    {
-      "id": 2026020375,
-      "date": "2026-11-22",
-      "status": "Final/SO",
-      "live": false,
-      "completed": true,
-      "exhibition": false,
-      "venue": "Enterprise Center",
-      "broadcast": "SNW, SN1, BN+",
-      "home": {
-        "abbr": "STL",
-        "name": "St. Louis Blues",
-        "nickname": "Blues",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/STL_light.svg",
-        "record": "14-10-3",
-        "score": 5,
-        "winner": true
-      },
-      "away": {
-        "abbr": "EDM",
-        "name": "Edmonton Oilers",
-        "nickname": "Oilers",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg",
-        "record": "18-7-4",
-        "score": 4,
-        "winner": false
-      }
-    },
-    {
-      "id": 2026020376,
-      "date": "2026-11-22",
-      "status": "Final",
-      "live": false,
-      "completed": true,
-      "exhibition": false,
-      "venue": "American Airlines Center",
-      "broadcast": "TVAS, SN-PIT, Prime Video",
-      "home": {
-        "abbr": "DAL",
-        "name": "Dallas Stars",
-        "nickname": "Stars",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg",
-        "record": "16-8-2",
-        "score": 1,
-        "winner": true
-      },
-      "away": {
-        "abbr": "PIT",
-        "name": "Pittsburgh Penguins",
-        "nickname": "Penguins",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg",
-        "record": "9-15-2",
-        "score": 0,
-        "winner": false
-      }
-    },
-    {
-      "id": 2026020377,
-      "date": "2026-11-22",
-      "status": "Final",
-      "live": false,
-      "completed": true,
-      "exhibition": false,
-      "venue": "Rogers Arena",
-      "broadcast": "SNP, CHSN",
-      "home": {
-        "abbr": "VAN",
-        "name": "Vancouver Canucks",
-        "nickname": "Canucks",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg",
-        "record": "6-21-2",
-        "score": 3,
-        "winner": false
-      },
-      "away": {
-        "abbr": "CHI",
-        "name": "Chicago Blackhawks",
-        "nickname": "Blackhawks",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg",
-        "record": "11-14-2",
-        "score": 6,
-        "winner": true
       }
     }
   ],
