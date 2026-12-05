@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T03:01:10.352237-05:00",
+  "generatedAt": "2026-12-05T12:15:41.448970-05:00",
   "team": "COL",
   "season": "2026\u201327",
   "seasonId": 20262027,
@@ -2828,6 +2828,18 @@
         "sv": 0.9,
         "gaa": 2.94012,
         "so": 2
+      },
+      {
+        "id": 8484996,
+        "name": "Ilya Nabokov",
+        "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8484996.png",
+        "gp": null,
+        "wins": null,
+        "losses": null,
+        "otl": null,
+        "sv": null,
+        "gaa": null,
+        "so": null
       }
     ]
   },

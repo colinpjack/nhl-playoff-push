@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T03:01:10.352237-05:00",
+  "generatedAt": "2026-12-05T12:15:41.448970-05:00",
   "team": "DET",
   "season": "2026\u201327",
   "seasonId": 20262027,
@@ -2728,16 +2728,16 @@
         "toi": "10:19"
       },
       {
-        "id": 8481523,
-        "name": "Kirby Dach",
+        "id": 8484160,
+        "name": "Nate Danielson",
         "position": "C",
-        "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8481523.png",
-        "gp": 5,
+        "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8484160.png",
+        "gp": 13,
         "goals": 0,
-        "assists": 0,
-        "points": 0,
-        "plusMinus": 0,
-        "toi": "14:27"
+        "assists": 2,
+        "points": 2,
+        "plusMinus": -5,
+        "toi": "10:52"
       }
     ],
     "defense": [
@@ -2847,7 +2847,7 @@
         "wins": 4,
         "losses": 6,
         "otl": 2,
-        "sv": 0.92,
+        "sv": 0.921,
         "gaa": 2.073589,
         "so": 2
       },
