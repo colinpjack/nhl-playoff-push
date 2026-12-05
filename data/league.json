@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T12:28:00.332235-05:00",
+  "generatedAt": "2026-12-04T19:14:25.381993-05:00",
   "season": "2026\u201327",
   "mode": "live",
   "weekLabel": "Week of Nov 30",
@@ -1052,7 +1052,7 @@
       "formDiff": -1,
       "formDirection": "down",
       "nextLabel": "vs SJS",
-      "nextTitle": "Regular season \u00b7 Fri, Dec 4 \u00b7 7:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "111",
       "magicKind": "",
       "magicTitle": "111 more points guarantees Metropolitan top three, no matter how the rest of the East finishes. A win is worth 2. An overtime loss still hands the other team a point."
@@ -1934,7 +1934,7 @@
       "formDiff": -13,
       "formDirection": "down",
       "nextLabel": "@ NYI",
-      "nextTitle": "Regular season \u00b7 Fri, Dec 4 \u00b7 7:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "\u2014",
       "magicKind": "",
       "magicTitle": "Every contender can still finish level with a club that wins out. The clinch number appears once rivals are capped."
@@ -2234,7 +2234,7 @@
         "formDiff": -13,
         "formDirection": "down",
         "nextLabel": "@ NYI",
-        "nextTitle": "Regular season \u00b7 Fri, Dec 4 \u00b7 7:00 PM",
+        "nextTitle": "Regular season \u00b7 Live",
         "magicValue": "\u2014",
         "magicKind": "",
         "magicTitle": "Every contender can still finish level with a club that wins out. The clinch number appears once rivals are capped."
@@ -2689,7 +2689,7 @@
       "formDiff": -1,
       "formDirection": "down",
       "nextLabel": "vs SJS",
-      "nextTitle": "Regular season \u00b7 Fri, Dec 4 \u00b7 7:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "111",
       "magicKind": "",
       "magicTitle": "111 more points guarantees Metropolitan top three, no matter how the rest of the East finishes. A win is worth 2. An overtime loss still hands the other team a point.",
@@ -3915,7 +3915,7 @@
       "formDiff": -13,
       "formDirection": "down",
       "nextLabel": "@ NYI",
-      "nextTitle": "Regular season \u00b7 Fri, Dec 4 \u00b7 7:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "\u2014",
       "magicKind": "",
       "magicTitle": "Every contender can still finish level with a club that wins out. The clinch number appears once rivals are capped.",
@@ -5069,8 +5069,8 @@
     {
       "id": 2026020460,
       "date": "2026-12-04",
-      "status": "Fri, Dec 4 \u00b7 7:00 PM",
-      "live": false,
+      "status": "Live",
+      "live": true,
       "completed": false,
       "exhibition": false,
       "venue": "UBS Arena",
@@ -5081,7 +5081,7 @@
         "nickname": "Islanders",
         "logo": "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg",
         "record": "14-9-5",
-        "score": ""
+        "score": 0
       },
       "away": {
         "abbr": "SJS",
@@ -5089,7 +5089,7 @@
         "nickname": "Sharks",
         "logo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
         "record": "12-17-2",
-        "score": ""
+        "score": 0
       }
     },
     {
