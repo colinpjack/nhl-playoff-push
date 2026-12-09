@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T09:56:25.292022-05:00",
+  "generatedAt": "2026-12-08T20:19:31.233144-05:00",
   "team": "NYR",
   "season": "2026\u201327",
   "seasonId": 20262027,
@@ -1655,7 +1655,7 @@
       "id": 2026020490,
       "date": "2026-12-08",
       "start": "2026-12-09T00:00:00Z",
-      "state": "FUT",
+      "state": "LIVE",
       "venue": "Lenovo Center",
       "isHome": false,
       "opponent": {
@@ -1671,10 +1671,10 @@
       "awayWinPct": 18.0,
       "homeAbbr": "CAR",
       "awayAbbr": "NYR",
-      "homeScore": null,
-      "awayScore": null,
-      "usScore": null,
-      "themScore": null,
+      "homeScore": 2,
+      "awayScore": 0,
+      "usScore": 0,
+      "themScore": 2,
       "ot": false,
       "backToBack": true,
       "divisionGame": true,
@@ -2415,7 +2415,7 @@
       "id": 2026020490,
       "date": "2026-12-08",
       "start": "2026-12-09T00:00:00Z",
-      "state": "FUT",
+      "state": "LIVE",
       "venue": "Lenovo Center",
       "isHome": false,
       "opponent": {
@@ -2431,10 +2431,10 @@
       "awayWinPct": 18.0,
       "homeAbbr": "CAR",
       "awayAbbr": "NYR",
-      "homeScore": null,
-      "awayScore": null,
-      "usScore": null,
-      "themScore": null,
+      "homeScore": 2,
+      "awayScore": 0,
+      "usScore": 0,
+      "themScore": 2,
       "ot": false,
       "backToBack": true,
       "divisionGame": true,
@@ -2620,18 +2620,6 @@
         "toi": "19:26"
       },
       {
-        "id": 8476459,
-        "name": "Mika Zibanejad",
-        "position": "C",
-        "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8476459.png",
-        "gp": 30,
-        "goals": 9,
-        "assists": 17,
-        "points": 26,
-        "plusMinus": -10,
-        "toi": "20:22"
-      },
-      {
         "id": 8481789,
         "name": "Tye Kartye",
         "position": "L",
@@ -2738,6 +2726,18 @@
         "points": 3,
         "plusMinus": 0,
         "toi": "8:08"
+      },
+      {
+        "id": 8479390,
+        "name": "Taylor Raddysh",
+        "position": "R",
+        "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8479390.png",
+        "gp": 13,
+        "goals": 0,
+        "assists": 3,
+        "points": 3,
+        "plusMinus": 1,
+        "toi": "9:42"
       }
     ],
     "defense": [
