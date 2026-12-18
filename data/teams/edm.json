@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T16:16:48.318612-05:00",
+  "generatedAt": "2026-12-17T19:47:38.014210-05:00",
   "team": "EDM",
   "season": "2026\u201327",
   "seasonId": 20262027,
@@ -1655,7 +1655,7 @@
       "id": 2026020557,
       "date": "2026-12-17",
       "start": "2026-12-18T01:00:00Z",
-      "state": "FUT",
+      "state": "PRE",
       "venue": "Rogers Place",
       "isHome": true,
       "opponent": {
@@ -2415,7 +2415,7 @@
       "id": 2026020557,
       "date": "2026-12-17",
       "start": "2026-12-18T01:00:00Z",
-      "state": "FUT",
+      "state": "PRE",
       "venue": "Rogers Place",
       "isHome": true,
       "opponent": {
