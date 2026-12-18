@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T01:40:53.119426-05:00",
+  "generatedAt": "2026-12-18T13:25:55.665496-05:00",
   "season": "2026\u201327",
   "mode": "live",
   "weekLabel": "Week of Dec 14",
@@ -660,7 +660,7 @@
       "formDiff": 1,
       "formDirection": "up",
       "nextLabel": "vs CHI",
-      "nextTitle": "Regular season \u00b7 Fri, Dec 18 \u00b7 1:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "89",
       "magicKind": "",
       "magicTitle": "89 more points guarantees a wild card, no matter how the rest of the East finishes. A win is worth 2. An overtime loss still hands the other team a point. The other route needs 91."
@@ -1934,7 +1934,7 @@
       "formDiff": -11,
       "formDirection": "down",
       "nextLabel": "@ OTT",
-      "nextTitle": "Regular season \u00b7 Fri, Dec 18 \u00b7 1:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "\u2014",
       "magicKind": "",
       "magicTitle": "Every contender can still finish level with a club that wins out. The clinch number appears once rivals are capped."
@@ -2234,7 +2234,7 @@
         "formDiff": -11,
         "formDirection": "down",
         "nextLabel": "@ OTT",
-        "nextTitle": "Regular season \u00b7 Fri, Dec 18 \u00b7 1:00 PM",
+        "nextTitle": "Regular season \u00b7 Live",
         "magicValue": "\u2014",
         "magicKind": "",
         "magicTitle": "Every contender can still finish level with a club that wins out. The clinch number appears once rivals are capped."
@@ -2485,7 +2485,7 @@
       "formDiff": 1,
       "formDirection": "up",
       "nextLabel": "vs CHI",
-      "nextTitle": "Regular season \u00b7 Fri, Dec 18 \u00b7 1:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "89",
       "magicKind": "",
       "magicTitle": "89 more points guarantees a wild card, no matter how the rest of the East finishes. A win is worth 2. An overtime loss still hands the other team a point. The other route needs 91.",
@@ -3966,7 +3966,7 @@
       "formDiff": -11,
       "formDirection": "down",
       "nextLabel": "@ OTT",
-      "nextTitle": "Regular season \u00b7 Fri, Dec 18 \u00b7 1:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "\u2014",
       "magicKind": "",
       "magicTitle": "Every contender can still finish level with a club that wins out. The clinch number appears once rivals are capped.",
@@ -4072,7 +4072,7 @@
       "formDiff": 1,
       "formDirection": "up",
       "nextLabel": "vs CHI",
-      "nextTitle": "Regular season \u00b7 Fri, Dec 18 \u00b7 1:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "89",
       "magicKind": "",
       "magicTitle": "89 more points guarantees a wild card, no matter how the rest of the East finishes. A win is worth 2. An overtime loss still hands the other team a point. The other route needs 91."
@@ -5039,8 +5039,8 @@
     {
       "id": 2026020560,
       "date": "2026-12-18",
-      "status": "Fri, Dec 18 \u00b7 1:00 PM",
-      "live": false,
+      "status": "Live",
+      "live": true,
       "completed": false,
       "exhibition": false,
       "venue": "PSD Bank Dome",
@@ -5051,7 +5051,7 @@
         "nickname": "Senators",
         "logo": "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg",
         "record": "22-9-5",
-        "score": ""
+        "score": 0
       },
       "away": {
         "abbr": "CHI",
@@ -5059,7 +5059,7 @@
         "nickname": "Blackhawks",
         "logo": "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg",
         "record": "12-20-2",
-        "score": ""
+        "score": 0
       }
     },
     {
