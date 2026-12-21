@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T04:45:23.677254-05:00",
+  "generatedAt": "2026-12-21T14:31:46.376366-05:00",
   "team": "WPG",
   "season": "2026\u201327",
   "seasonId": 20262027,
@@ -2826,16 +2826,16 @@
         "toi": "14:02"
       },
       {
-        "id": 8482459,
-        "name": "Tyrel Bauer",
+        "id": 8481567,
+        "name": "Henry Thrun",
         "position": "D",
-        "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8482459.png",
-        "gp": 26,
-        "goals": 1,
-        "assists": 1,
-        "points": 2,
+        "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8481567.png",
+        "gp": 15,
+        "goals": 0,
+        "assists": 0,
+        "points": 0,
         "plusMinus": -2,
-        "toi": "7:54"
+        "toi": "14:01"
       }
     ],
     "goalies": [
@@ -2864,9 +2864,9 @@
         "so": 0
       },
       {
-        "id": 8483659,
-        "name": "Isaac Poulter",
-        "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8483659.png",
+        "id": 8483711,
+        "name": "Domenic DiVincentiis",
+        "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8483711.png",
         "gp": null,
         "wins": null,
         "losses": null,

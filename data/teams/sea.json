@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T04:45:23.677254-05:00",
+  "generatedAt": "2026-12-21T14:31:46.376366-05:00",
   "team": "SEA",
   "season": "2026\u201327",
   "seasonId": 20262027,
@@ -2604,7 +2604,7 @@
         "goals": 14,
         "assists": 15,
         "points": 29,
-        "plusMinus": -1,
+        "plusMinus": -2,
         "toi": "16:41"
       },
       {
@@ -2616,7 +2616,7 @@
         "goals": 13,
         "assists": 16,
         "points": 29,
-        "plusMinus": 9,
+        "plusMinus": 8,
         "toi": "18:38"
       },
       {
@@ -2628,7 +2628,7 @@
         "goals": 7,
         "assists": 18,
         "points": 25,
-        "plusMinus": 4,
+        "plusMinus": 3,
         "toi": "15:19"
       },
       {
@@ -2664,7 +2664,7 @@
         "goals": 3,
         "assists": 15,
         "points": 18,
-        "plusMinus": -16,
+        "plusMinus": -15,
         "toi": "18:13"
       },
       {
@@ -2676,7 +2676,7 @@
         "goals": 8,
         "assists": 10,
         "points": 18,
-        "plusMinus": -14,
+        "plusMinus": -13,
         "toi": "16:45"
       },
       {
@@ -2736,7 +2736,7 @@
         "goals": 4,
         "assists": 5,
         "points": 9,
-        "plusMinus": 2,
+        "plusMinus": 3,
         "toi": "16:22"
       }
     ],
@@ -2750,7 +2750,7 @@
         "goals": 9,
         "assists": 19,
         "points": 28,
-        "plusMinus": 7,
+        "plusMinus": 6,
         "toi": "24:22"
       },
       {
@@ -2762,7 +2762,7 @@
         "goals": 8,
         "assists": 12,
         "points": 20,
-        "plusMinus": -7,
+        "plusMinus": -6,
         "toi": "22:02"
       },
       {
@@ -2774,7 +2774,7 @@
         "goals": 5,
         "assists": 7,
         "points": 12,
-        "plusMinus": 1,
+        "plusMinus": 2,
         "toi": "22:31"
       },
       {
@@ -2786,7 +2786,7 @@
         "goals": 1,
         "assists": 5,
         "points": 6,
-        "plusMinus": 4,
+        "plusMinus": 3,
         "toi": "13:54"
       },
       {
@@ -2848,7 +2848,7 @@
         "losses": 5,
         "otl": 4,
         "sv": 0.895,
-        "gaa": 3.11043,
+        "gaa": 3.110379,
         "so": 0
       }
     ]

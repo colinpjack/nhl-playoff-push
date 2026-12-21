@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T04:45:23.677254-05:00",
+  "generatedAt": "2026-12-21T14:31:46.376366-05:00",
   "season": "2026\u201327",
   "mode": "live",
   "weekLabel": "Week of Dec 21",
@@ -1346,7 +1346,7 @@
       "formDiff": -4,
       "formDirection": "down",
       "nextLabel": "@ TOR",
-      "nextTitle": "Regular season \u00b7 Mon, Dec 21 \u00b7 2:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "102",
       "magicKind": "",
       "magicTitle": "102 more points guarantees Metropolitan top three, no matter how the rest of the East finishes. A win is worth 2. An overtime loss still hands the other team a point."
@@ -1885,7 +1885,7 @@
       "formDiff": -6,
       "formDirection": "down",
       "nextLabel": "vs WSH",
-      "nextTitle": "Regular season \u00b7 Mon, Dec 21 \u00b7 2:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "\u2014",
       "magicKind": "",
       "magicTitle": "Every contender can still finish level with a club that wins out. The clinch number appears once rivals are capped."
@@ -2332,7 +2332,7 @@
         "formDiff": -6,
         "formDirection": "down",
         "nextLabel": "vs WSH",
-        "nextTitle": "Regular season \u00b7 Mon, Dec 21 \u00b7 2:00 PM",
+        "nextTitle": "Regular season \u00b7 Live",
         "magicValue": "\u2014",
         "magicKind": "",
         "magicTitle": "Every contender can still finish level with a club that wins out. The clinch number appears once rivals are capped."
@@ -2944,7 +2944,7 @@
       "formDiff": -4,
       "formDirection": "down",
       "nextLabel": "@ TOR",
-      "nextTitle": "Regular season \u00b7 Mon, Dec 21 \u00b7 2:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "102",
       "magicKind": "",
       "magicTitle": "102 more points guarantees Metropolitan top three, no matter how the rest of the East finishes. A win is worth 2. An overtime loss still hands the other team a point.",
@@ -3199,7 +3199,7 @@
       "formDiff": -6,
       "formDirection": "down",
       "nextLabel": "vs WSH",
-      "nextTitle": "Regular season \u00b7 Mon, Dec 21 \u00b7 2:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "\u2014",
       "magicKind": "",
       "magicTitle": "Every contender can still finish level with a club that wins out. The clinch number appears once rivals are capped.",
@@ -4229,8 +4229,8 @@
     {
       "id": 2026020585,
       "date": "2026-12-21",
-      "status": "Mon, Dec 21 \u00b7 2:00 PM",
-      "live": false,
+      "status": "Live",
+      "live": true,
       "completed": false,
       "exhibition": false,
       "venue": "Scotiabank Arena",
@@ -4241,7 +4241,7 @@
         "nickname": "Maple Leafs",
         "logo": "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg",
         "record": "12-19-6",
-        "score": ""
+        "score": 0
       },
       "away": {
         "abbr": "WSH",
@@ -4249,7 +4249,7 @@
         "nickname": "Capitals",
         "logo": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg",
         "record": "18-15-0",
-        "score": ""
+        "score": 0
       }
     },
     {
