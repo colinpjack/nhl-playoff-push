@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T04:00:16.565121-05:00",
+  "generatedAt": "2026-12-22T11:52:32.948232-05:00",
   "team": "NYI",
   "season": "2026\u201327",
   "seasonId": 20262027,
@@ -2828,6 +2828,18 @@
         "sv": 0.895,
         "gaa": 2.963537,
         "so": 0
+      },
+      {
+        "id": 8486136,
+        "name": "Joshua Kotai",
+        "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYI/8486136.png",
+        "gp": null,
+        "wins": null,
+        "losses": null,
+        "otl": null,
+        "sv": null,
+        "gaa": null,
+        "so": null
       }
     ]
   },
