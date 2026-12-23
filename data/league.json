@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T11:52:32.948232-05:00",
+  "generatedAt": "2026-12-22T21:28:38.850242-05:00",
   "season": "2026\u201327",
   "mode": "live",
   "weekLabel": "Week of Dec 21",
@@ -170,7 +170,7 @@
       "formDiff": 5,
       "formDirection": "up",
       "nextLabel": "@ PIT",
-      "nextTitle": "Regular season \u00b7 Tue, Dec 22 \u00b7 7:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "\u2014",
       "magicKind": "",
       "magicTitle": "Every contender can still finish level with a club that wins out. The clinch number appears once rivals are capped."
@@ -219,7 +219,7 @@
       "formDiff": 7,
       "formDirection": "up",
       "nextLabel": "@ TBL",
-      "nextTitle": "Regular season \u00b7 Tue, Dec 22 \u00b7 7:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "92",
       "magicKind": "",
       "magicTitle": "92 more points guarantees a wild card, no matter how the rest of the West finishes. A win is worth 2. An overtime loss still hands the other team a point. The other route needs 99."
@@ -562,7 +562,7 @@
       "formDiff": 3,
       "formDirection": "up",
       "nextLabel": "@ NYR",
-      "nextTitle": "Regular season \u00b7 Tue, Dec 22 \u00b7 7:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "84",
       "magicKind": "",
       "magicTitle": "84 more points guarantees Metropolitan top three, no matter how the rest of the East finishes. A win is worth 2. An overtime loss still hands the other team a point."
@@ -611,7 +611,7 @@
       "formDiff": 1,
       "formDirection": "up",
       "nextLabel": "vs LAK",
-      "nextTitle": "Regular season \u00b7 Tue, Dec 22 \u00b7 8:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "81",
       "magicKind": "",
       "magicTitle": "81 more points guarantees a wild card, no matter how the rest of the West finishes. A win is worth 2. An overtime loss still hands the other team a point. The other route needs 87."
@@ -856,7 +856,7 @@
       "formDiff": 2,
       "formDirection": "up",
       "nextLabel": "vs STL",
-      "nextTitle": "Regular season \u00b7 Tue, Dec 22 \u00b7 7:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "94",
       "magicKind": "",
       "magicTitle": "94 more points guarantees Atlantic top three, no matter how the rest of the East finishes. A win is worth 2. An overtime loss still hands the other team a point."
@@ -905,7 +905,7 @@
       "formDiff": -1,
       "formDirection": "down",
       "nextLabel": "vs WPG",
-      "nextTitle": "Regular season \u00b7 Tue, Dec 22 \u00b7 8:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "91",
       "magicKind": "",
       "magicTitle": "91 more points guarantees a wild card, no matter how the rest of the West finishes. A win is worth 2. An overtime loss still hands the other team a point. The other route needs 98."
@@ -954,7 +954,7 @@
       "formDiff": 7,
       "formDirection": "up",
       "nextLabel": "@ TBL",
-      "nextTitle": "Regular season \u00b7 Tue, Dec 22 \u00b7 7:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "92",
       "magicKind": "",
       "magicTitle": "92 more points guarantees a wild card, no matter how the rest of the West finishes. A win is worth 2. An overtime loss still hands the other team a point. The other route needs 99."
@@ -1003,7 +1003,7 @@
       "formDiff": -4,
       "formDirection": "down",
       "nextLabel": "vs CGY",
-      "nextTitle": "Regular season \u00b7 Tue, Dec 22 \u00b7 8:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "92",
       "magicKind": "",
       "magicTitle": "92 more points guarantees a wild card, no matter how the rest of the West finishes. A win is worth 2. An overtime loss still hands the other team a point. The other route needs 98."
@@ -1052,7 +1052,7 @@
       "formDiff": 3,
       "formDirection": "up",
       "nextLabel": "@ CBJ",
-      "nextTitle": "Regular season \u00b7 Tue, Dec 22 \u00b7 7:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "\u2014",
       "magicKind": "",
       "magicTitle": "Every contender can still finish level with a club that wins out. The clinch number appears once rivals are capped."
@@ -1101,7 +1101,7 @@
       "formDiff": 5,
       "formDirection": "up",
       "nextLabel": "@ PIT",
-      "nextTitle": "Regular season \u00b7 Tue, Dec 22 \u00b7 7:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "\u2014",
       "magicKind": "",
       "magicTitle": "Every contender can still finish level with a club that wins out. The clinch number appears once rivals are capped."
@@ -1150,7 +1150,7 @@
       "formDiff": 0,
       "formDirection": "flat",
       "nextLabel": "vs BOS",
-      "nextTitle": "Regular season \u00b7 Tue, Dec 22 \u00b7 7:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "\u2014",
       "magicKind": "",
       "magicTitle": "Every contender can still finish level with a club that wins out. The clinch number appears once rivals are capped."
@@ -1248,7 +1248,7 @@
       "formDiff": 1,
       "formDirection": "up",
       "nextLabel": "@ NSH",
-      "nextTitle": "Regular season \u00b7 Tue, Dec 22 \u00b7 8:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "\u2014",
       "magicKind": "",
       "magicTitle": "Every contender can still finish level with a club that wins out. The clinch number appears once rivals are capped."
@@ -1395,7 +1395,7 @@
       "formDiff": 3,
       "formDirection": "up",
       "nextLabel": "vs MTL",
-      "nextTitle": "Regular season \u00b7 Tue, Dec 22 \u00b7 7:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "\u2014",
       "magicKind": "",
       "magicTitle": "Every contender can still finish level with a club that wins out. The clinch number appears once rivals are capped."
@@ -1542,7 +1542,7 @@
       "formDiff": -8,
       "formDirection": "down",
       "nextLabel": "@ NYI",
-      "nextTitle": "Regular season \u00b7 Tue, Dec 22 \u00b7 7:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "\u2014",
       "magicKind": "",
       "magicTitle": "Every contender can still finish level with a club that wins out. The clinch number appears once rivals are capped."
@@ -1591,7 +1591,7 @@
       "formDiff": -7,
       "formDirection": "down",
       "nextLabel": "vs NJD",
-      "nextTitle": "Regular season \u00b7 Tue, Dec 22 \u00b7 7:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "\u2014",
       "magicKind": "",
       "magicTitle": "Every contender can still finish level with a club that wins out. The clinch number appears once rivals are capped."
@@ -1689,7 +1689,7 @@
       "formDiff": 4,
       "formDirection": "up",
       "nextLabel": "vs BUF",
-      "nextTitle": "Regular season \u00b7 Tue, Dec 22 \u00b7 7:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "\u2014",
       "magicKind": "",
       "magicTitle": "Every contender can still finish level with a club that wins out. The clinch number appears once rivals are capped."
@@ -1738,7 +1738,7 @@
       "formDiff": 3,
       "formDirection": "up",
       "nextLabel": "vs TOR",
-      "nextTitle": "Regular season \u00b7 Tue, Dec 22 \u00b7 7:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "\u2014",
       "magicKind": "",
       "magicTitle": "Every contender can still finish level with a club that wins out. The clinch number appears once rivals are capped."
@@ -1787,7 +1787,7 @@
       "formDiff": -3,
       "formDirection": "down",
       "nextLabel": "@ MIN",
-      "nextTitle": "Regular season \u00b7 Tue, Dec 22 \u00b7 8:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "\u2014",
       "magicKind": "",
       "magicTitle": "Every contender can still finish level with a club that wins out. The clinch number appears once rivals are capped."
@@ -1836,7 +1836,7 @@
       "formDiff": -5,
       "formDirection": "down",
       "nextLabel": "@ DAL",
-      "nextTitle": "Regular season \u00b7 Tue, Dec 22 \u00b7 8:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "\u2014",
       "magicKind": "",
       "magicTitle": "Every contender can still finish level with a club that wins out. The clinch number appears once rivals are capped."
@@ -1934,7 +1934,7 @@
       "formDiff": -8,
       "formDirection": "down",
       "nextLabel": "@ DET",
-      "nextTitle": "Regular season \u00b7 Tue, Dec 22 \u00b7 7:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "\u2014",
       "magicKind": "",
       "magicTitle": "Every contender can still finish level with a club that wins out. The clinch number appears once rivals are capped."
@@ -2036,7 +2036,7 @@
         "formDiff": 7,
         "formDirection": "up",
         "nextLabel": "@ TBL",
-        "nextTitle": "Regular season \u00b7 Tue, Dec 22 \u00b7 7:00 PM",
+        "nextTitle": "Regular season \u00b7 Live",
         "magicValue": "92",
         "magicKind": "",
         "magicTitle": "92 more points guarantees a wild card, no matter how the rest of the West finishes. A win is worth 2. An overtime loss still hands the other team a point. The other route needs 99."
@@ -2234,7 +2234,7 @@
         "formDiff": -8,
         "formDirection": "down",
         "nextLabel": "@ NYI",
-        "nextTitle": "Regular season \u00b7 Tue, Dec 22 \u00b7 7:00 PM",
+        "nextTitle": "Regular season \u00b7 Live",
         "magicValue": "\u2014",
         "magicKind": "",
         "magicTitle": "Every contender can still finish level with a club that wins out. The clinch number appears once rivals are capped."
@@ -2283,7 +2283,7 @@
         "formDiff": -8,
         "formDirection": "down",
         "nextLabel": "@ DET",
-        "nextTitle": "Regular season \u00b7 Tue, Dec 22 \u00b7 7:00 PM",
+        "nextTitle": "Regular season \u00b7 Live",
         "magicValue": "\u2014",
         "magicKind": "",
         "magicTitle": "Every contender can still finish level with a club that wins out. The clinch number appears once rivals are capped."
@@ -2332,7 +2332,7 @@
         "formDiff": -7,
         "formDirection": "down",
         "nextLabel": "vs NJD",
-        "nextTitle": "Regular season \u00b7 Tue, Dec 22 \u00b7 7:00 PM",
+        "nextTitle": "Regular season \u00b7 Live",
         "magicValue": "\u2014",
         "magicKind": "",
         "magicTitle": "Every contender can still finish level with a club that wins out. The clinch number appears once rivals are capped."
@@ -2381,7 +2381,7 @@
         "formDiff": -5,
         "formDirection": "down",
         "nextLabel": "@ DAL",
-        "nextTitle": "Regular season \u00b7 Tue, Dec 22 \u00b7 8:00 PM",
+        "nextTitle": "Regular season \u00b7 Live",
         "magicValue": "\u2014",
         "magicKind": "",
         "magicTitle": "Every contender can still finish level with a club that wins out. The clinch number appears once rivals are capped."
@@ -2536,7 +2536,7 @@
       "formDiff": 3,
       "formDirection": "up",
       "nextLabel": "@ NYR",
-      "nextTitle": "Regular season \u00b7 Tue, Dec 22 \u00b7 7:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "84",
       "magicKind": "",
       "magicTitle": "84 more points guarantees Metropolitan top three, no matter how the rest of the East finishes. A win is worth 2. An overtime loss still hands the other team a point.",
@@ -2638,7 +2638,7 @@
       "formDiff": 2,
       "formDirection": "up",
       "nextLabel": "vs STL",
-      "nextTitle": "Regular season \u00b7 Tue, Dec 22 \u00b7 7:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "94",
       "magicKind": "",
       "magicTitle": "94 more points guarantees Atlantic top three, no matter how the rest of the East finishes. A win is worth 2. An overtime loss still hands the other team a point.",
@@ -2689,7 +2689,7 @@
       "formDiff": 0,
       "formDirection": "flat",
       "nextLabel": "vs BOS",
-      "nextTitle": "Regular season \u00b7 Tue, Dec 22 \u00b7 7:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "\u2014",
       "magicKind": "",
       "magicTitle": "Every contender can still finish level with a club that wins out. The clinch number appears once rivals are capped.",
@@ -2740,7 +2740,7 @@
       "formDiff": 3,
       "formDirection": "up",
       "nextLabel": "@ CBJ",
-      "nextTitle": "Regular season \u00b7 Tue, Dec 22 \u00b7 7:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "\u2014",
       "magicKind": "",
       "magicTitle": "Every contender can still finish level with a club that wins out. The clinch number appears once rivals are capped.",
@@ -2791,7 +2791,7 @@
       "formDiff": 5,
       "formDirection": "up",
       "nextLabel": "@ PIT",
-      "nextTitle": "Regular season \u00b7 Tue, Dec 22 \u00b7 7:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "\u2014",
       "magicKind": "",
       "magicTitle": "Every contender can still finish level with a club that wins out. The clinch number appears once rivals are capped.",
@@ -2842,7 +2842,7 @@
       "formDiff": -7,
       "formDirection": "down",
       "nextLabel": "vs NJD",
-      "nextTitle": "Regular season \u00b7 Tue, Dec 22 \u00b7 7:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "\u2014",
       "magicKind": "",
       "magicTitle": "Every contender can still finish level with a club that wins out. The clinch number appears once rivals are capped.",
@@ -2893,7 +2893,7 @@
       "formDiff": -8,
       "formDirection": "down",
       "nextLabel": "@ NYI",
-      "nextTitle": "Regular season \u00b7 Tue, Dec 22 \u00b7 7:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "\u2014",
       "magicKind": "",
       "magicTitle": "Every contender can still finish level with a club that wins out. The clinch number appears once rivals are capped.",
@@ -3046,7 +3046,7 @@
       "formDiff": 3,
       "formDirection": "up",
       "nextLabel": "vs MTL",
-      "nextTitle": "Regular season \u00b7 Tue, Dec 22 \u00b7 7:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "\u2014",
       "magicKind": "",
       "magicTitle": "Every contender can still finish level with a club that wins out. The clinch number appears once rivals are capped.",
@@ -3097,7 +3097,7 @@
       "formDiff": 4,
       "formDirection": "up",
       "nextLabel": "vs BUF",
-      "nextTitle": "Regular season \u00b7 Tue, Dec 22 \u00b7 7:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "\u2014",
       "magicKind": "",
       "magicTitle": "Every contender can still finish level with a club that wins out. The clinch number appears once rivals are capped.",
@@ -3148,7 +3148,7 @@
       "formDiff": 3,
       "formDirection": "up",
       "nextLabel": "vs TOR",
-      "nextTitle": "Regular season \u00b7 Tue, Dec 22 \u00b7 7:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "\u2014",
       "magicKind": "",
       "magicTitle": "Every contender can still finish level with a club that wins out. The clinch number appears once rivals are capped.",
@@ -3199,7 +3199,7 @@
       "formDiff": -8,
       "formDirection": "down",
       "nextLabel": "@ DET",
-      "nextTitle": "Regular season \u00b7 Tue, Dec 22 \u00b7 7:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "\u2014",
       "magicKind": "",
       "magicTitle": "Every contender can still finish level with a club that wins out. The clinch number appears once rivals are capped.",
@@ -3303,7 +3303,7 @@
       "formDiff": 1,
       "formDirection": "up",
       "nextLabel": "vs LAK",
-      "nextTitle": "Regular season \u00b7 Tue, Dec 22 \u00b7 8:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "81",
       "magicKind": "",
       "magicTitle": "81 more points guarantees a wild card, no matter how the rest of the West finishes. A win is worth 2. An overtime loss still hands the other team a point. The other route needs 87.",
@@ -3456,7 +3456,7 @@
       "formDiff": -1,
       "formDirection": "down",
       "nextLabel": "vs WPG",
-      "nextTitle": "Regular season \u00b7 Tue, Dec 22 \u00b7 8:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "91",
       "magicKind": "",
       "magicTitle": "91 more points guarantees a wild card, no matter how the rest of the West finishes. A win is worth 2. An overtime loss still hands the other team a point. The other route needs 98.",
@@ -3609,7 +3609,7 @@
       "formDiff": 7,
       "formDirection": "up",
       "nextLabel": "@ TBL",
-      "nextTitle": "Regular season \u00b7 Tue, Dec 22 \u00b7 7:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "92",
       "magicKind": "",
       "magicTitle": "92 more points guarantees a wild card, no matter how the rest of the West finishes. A win is worth 2. An overtime loss still hands the other team a point. The other route needs 99.",
@@ -3660,7 +3660,7 @@
       "formDiff": -4,
       "formDirection": "down",
       "nextLabel": "vs CGY",
-      "nextTitle": "Regular season \u00b7 Tue, Dec 22 \u00b7 8:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "92",
       "magicKind": "",
       "magicTitle": "92 more points guarantees a wild card, no matter how the rest of the West finishes. A win is worth 2. An overtime loss still hands the other team a point. The other route needs 98.",
@@ -3711,7 +3711,7 @@
       "formDiff": 1,
       "formDirection": "up",
       "nextLabel": "@ NSH",
-      "nextTitle": "Regular season \u00b7 Tue, Dec 22 \u00b7 8:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "\u2014",
       "magicKind": "",
       "magicTitle": "Every contender can still finish level with a club that wins out. The clinch number appears once rivals are capped.",
@@ -3864,7 +3864,7 @@
       "formDiff": -5,
       "formDirection": "down",
       "nextLabel": "@ DAL",
-      "nextTitle": "Regular season \u00b7 Tue, Dec 22 \u00b7 8:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "\u2014",
       "magicKind": "",
       "magicTitle": "Every contender can still finish level with a club that wins out. The clinch number appears once rivals are capped.",
@@ -3915,7 +3915,7 @@
       "formDiff": -3,
       "formDirection": "down",
       "nextLabel": "@ MIN",
-      "nextTitle": "Regular season \u00b7 Tue, Dec 22 \u00b7 8:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "\u2014",
       "magicKind": "",
       "magicTitle": "Every contender can still finish level with a club that wins out. The clinch number appears once rivals are capped.",
@@ -4170,7 +4170,7 @@
       "formDiff": 1,
       "formDirection": "up",
       "nextLabel": "vs LAK",
-      "nextTitle": "Regular season \u00b7 Tue, Dec 22 \u00b7 8:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "81",
       "magicKind": "",
       "magicTitle": "81 more points guarantees a wild card, no matter how the rest of the West finishes. A win is worth 2. An overtime loss still hands the other team a point. The other route needs 87."
@@ -4369,8 +4369,8 @@
     {
       "id": 2026020590,
       "date": "2026-12-22",
-      "status": "Tue, Dec 22 \u00b7 7:00 PM",
-      "live": false,
+      "status": "Live",
+      "live": true,
       "completed": false,
       "exhibition": false,
       "venue": "Benchmark International Arena",
@@ -4381,7 +4381,7 @@
         "nickname": "Lightning",
         "logo": "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg",
         "record": "20-12-4",
-        "score": ""
+        "score": 0
       },
       "away": {
         "abbr": "STL",
@@ -4389,14 +4389,14 @@
         "nickname": "Blues",
         "logo": "https://assets.nhle.com/logos/nhl/svg/STL_light.svg",
         "record": "20-14-4",
-        "score": ""
+        "score": 1
       }
     },
     {
       "id": 2026020591,
       "date": "2026-12-22",
-      "status": "Tue, Dec 22 \u00b7 7:00 PM",
-      "live": false,
+      "status": "Live",
+      "live": true,
       "completed": false,
       "exhibition": false,
       "venue": "UBS Arena",
@@ -4407,7 +4407,7 @@
         "nickname": "Islanders",
         "logo": "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg",
         "record": "17-12-7",
-        "score": ""
+        "score": 4
       },
       "away": {
         "abbr": "BOS",
@@ -4415,14 +4415,14 @@
         "nickname": "Bruins",
         "logo": "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg",
         "record": "19-16-1",
-        "score": ""
+        "score": 2
       }
     },
     {
       "id": 2026020592,
       "date": "2026-12-22",
-      "status": "Tue, Dec 22 \u00b7 7:00 PM",
-      "live": false,
+      "status": "Live",
+      "live": true,
       "completed": false,
       "exhibition": false,
       "venue": "Madison Square Garden",
@@ -4433,7 +4433,7 @@
         "nickname": "Rangers",
         "logo": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
         "record": "18-16-3",
-        "score": ""
+        "score": 3
       },
       "away": {
         "abbr": "NJD",
@@ -4441,14 +4441,14 @@
         "nickname": "Devils",
         "logo": "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg",
         "record": "27-10-0",
-        "score": ""
+        "score": 2
       }
     },
     {
       "id": 2026020593,
       "date": "2026-12-22",
-      "status": "Tue, Dec 22 \u00b7 7:00 PM",
-      "live": false,
+      "status": "Live",
+      "live": true,
       "completed": false,
       "exhibition": false,
       "venue": "PPG Paints Arena",
@@ -4459,7 +4459,7 @@
         "nickname": "Penguins",
         "logo": "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg",
         "record": "15-18-3",
-        "score": ""
+        "score": 3
       },
       "away": {
         "abbr": "BUF",
@@ -4467,14 +4467,14 @@
         "nickname": "Sabres",
         "logo": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg",
         "record": "18-13-5",
-        "score": ""
+        "score": 4
       }
     },
     {
       "id": 2026020594,
       "date": "2026-12-22",
-      "status": "Tue, Dec 22 \u00b7 7:00 PM",
-      "live": false,
+      "status": "Live",
+      "live": true,
       "completed": false,
       "exhibition": false,
       "venue": "Nationwide Arena",
@@ -4485,7 +4485,7 @@
         "nickname": "Blue Jackets",
         "logo": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg",
         "record": "17-17-1",
-        "score": ""
+        "score": 3
       },
       "away": {
         "abbr": "MTL",
@@ -4493,14 +4493,14 @@
         "nickname": "Canadiens",
         "logo": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
         "record": "18-12-7",
-        "score": ""
+        "score": 3
       }
     },
     {
       "id": 2026020595,
       "date": "2026-12-22",
-      "status": "Tue, Dec 22 \u00b7 7:00 PM",
-      "live": false,
+      "status": "Live",
+      "live": true,
       "completed": false,
       "exhibition": false,
       "venue": "Little Caesars Arena",
@@ -4511,7 +4511,7 @@
         "nickname": "Red Wings",
         "logo": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
         "record": "13-18-5",
-        "score": ""
+        "score": 4
       },
       "away": {
         "abbr": "TOR",
@@ -4519,14 +4519,14 @@
         "nickname": "Maple Leafs",
         "logo": "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg",
         "record": "12-20-6",
-        "score": ""
+        "score": 3
       }
     },
     {
       "id": 2026020596,
       "date": "2026-12-22",
-      "status": "Tue, Dec 22 \u00b7 8:00 PM",
-      "live": false,
+      "status": "Live",
+      "live": true,
       "completed": false,
       "exhibition": false,
       "venue": "Bridgestone Arena",
@@ -4537,7 +4537,7 @@
         "nickname": "Predators",
         "logo": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg",
         "record": "19-10-7",
-        "score": ""
+        "score": 0
       },
       "away": {
         "abbr": "WPG",
@@ -4545,14 +4545,14 @@
         "nickname": "Jets",
         "logo": "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg",
         "record": "18-15-5",
-        "score": ""
+        "score": 1
       }
     },
     {
       "id": 2026020597,
       "date": "2026-12-22",
-      "status": "Tue, Dec 22 \u00b7 8:00 PM",
-      "live": false,
+      "status": "Live",
+      "live": true,
       "completed": false,
       "exhibition": false,
       "venue": "American Airlines Center",
@@ -4563,7 +4563,7 @@
         "nickname": "Stars",
         "logo": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg",
         "record": "21-12-2",
-        "score": ""
+        "score": 3
       },
       "away": {
         "abbr": "CGY",
@@ -4571,14 +4571,14 @@
         "nickname": "Flames",
         "logo": "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg",
         "record": "14-19-4",
-        "score": ""
+        "score": 0
       }
     },
     {
       "id": 2026020598,
       "date": "2026-12-22",
-      "status": "Tue, Dec 22 \u00b7 8:00 PM",
-      "live": false,
+      "status": "Live",
+      "live": true,
       "completed": false,
       "exhibition": false,
       "venue": "Grand Casino Arena",
@@ -4589,7 +4589,7 @@
         "nickname": "Wild",
         "logo": "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg",
         "record": "24-7-7",
-        "score": ""
+        "score": 3
       },
       "away": {
         "abbr": "LAK",
@@ -4597,7 +4597,7 @@
         "nickname": "Kings",
         "logo": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
         "record": "14-17-3",
-        "score": ""
+        "score": 6
       }
     },
     {
