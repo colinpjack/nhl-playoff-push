@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T20:49:34.972142-05:00",
+  "generatedAt": "2026-12-26T18:06:45.550485-05:00",
   "team": "BOS",
   "season": "2026\u201327",
   "seasonId": 20262027,
@@ -2862,6 +2862,18 @@
         "sv": 0.92,
         "gaa": 2.373285,
         "so": 1
+      },
+      {
+        "id": 8485538,
+        "name": "Simon Zajicek",
+        "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BOS/8485538.png",
+        "gp": null,
+        "wins": null,
+        "losses": null,
+        "otl": null,
+        "sv": null,
+        "gaa": null,
+        "so": null
       }
     ]
   },
