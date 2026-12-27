@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T18:06:45.550485-05:00",
+  "generatedAt": "2026-12-26T21:38:05.740002-05:00",
   "team": "ANA",
   "season": "2026\u201327",
   "seasonId": 20262027,
@@ -35,7 +35,7 @@
     "status": "chasing",
     "kicker": "West Conference chase",
     "headline": "Right on the cut line",
-    "blurb": "The Ducks are 2 points back of the Pacific top three, the easier of the two routes in. The model has them at 21.9% to make it. They are on a W1 run."
+    "blurb": "The Ducks are 2 points back of the Pacific top three, the easier of the two routes in. The model has them at 24.9% to make it. They are on a W1 run."
   },
   "meters": {
     "primary": {
@@ -55,7 +55,7 @@
     }
   },
   "playoffOdds": {
-    "percent": 21.9,
+    "percent": 24.9,
     "sims": 2500,
     "note": "Each remaining game is simulated from points percentage, shrunk toward .500, with a home-ice bump. About 23% of games go past regulation and give the loser a point. Not a betting line."
   },
@@ -80,7 +80,7 @@
   "kpis": [
     {
       "label": "Playoff odds",
-      "value": "21.9%",
+      "value": "24.9%",
       "hint": "2,500 season sims",
       "stat": "Odds"
     },
@@ -122,7 +122,7 @@
     },
     {
       "label": "Schedule",
-      "value": ".560",
+      "value": ".559",
       "hint": "Average opponent strength still on the board",
       "stat": "SOS"
     }
@@ -305,7 +305,7 @@
       "xpts": 47.1,
       "otWins": 2,
       "soWins": 2,
-      "playoffPct": 98.9,
+      "playoffPct": 98.8,
       "inField": true,
       "path": "Central 2",
       "divisionRank": 2,
@@ -347,7 +347,7 @@
       "xpts": 42.8,
       "otWins": 1,
       "soWins": 2,
-      "playoffPct": 99.6,
+      "playoffPct": 99.8,
       "inField": true,
       "path": "Pacific 2",
       "divisionRank": 2,
@@ -390,7 +390,7 @@
       "xpts": 40.5,
       "otWins": 1,
       "soWins": 3,
-      "playoffPct": 65.6,
+      "playoffPct": 66.7,
       "inField": true,
       "path": "Central 3",
       "divisionRank": 3,
@@ -432,7 +432,7 @@
       "xpts": 41.6,
       "otWins": 4,
       "soWins": 2,
-      "playoffPct": 89.2,
+      "playoffPct": 88.6,
       "inField": true,
       "path": "Wild card",
       "divisionRank": 4,
@@ -474,7 +474,7 @@
       "xpts": 40.0,
       "otWins": 2,
       "soWins": 2,
-      "playoffPct": 82.1,
+      "playoffPct": 82.6,
       "inField": true,
       "path": "Wild card",
       "divisionRank": 5,
@@ -516,7 +516,7 @@
       "xpts": 30.5,
       "otWins": 5,
       "soWins": 4,
-      "playoffPct": 30.6,
+      "playoffPct": 27.4,
       "inField": true,
       "path": "Pacific 3",
       "divisionRank": 3,
@@ -559,7 +559,7 @@
       "xpts": 37.1,
       "otWins": 4,
       "soWins": 2,
-      "playoffPct": 40.9,
+      "playoffPct": 42.8,
       "inField": false,
       "path": "Out",
       "divisionRank": 6,
@@ -601,7 +601,7 @@
       "xpts": 38.3,
       "otWins": 2,
       "soWins": 3,
-      "playoffPct": 22.9,
+      "playoffPct": 20.2,
       "inField": false,
       "path": "Out",
       "divisionRank": 7,
@@ -643,7 +643,7 @@
       "xpts": 38.7,
       "otWins": 2,
       "soWins": 0,
-      "playoffPct": 21.9,
+      "playoffPct": 24.9,
       "inField": false,
       "path": "Out",
       "divisionRank": 4,
@@ -686,7 +686,7 @@
       "xpts": 32.8,
       "otWins": 1,
       "soWins": 2,
-      "playoffPct": 38.9,
+      "playoffPct": 38.8,
       "inField": false,
       "path": "Out",
       "divisionRank": 5,
@@ -772,7 +772,7 @@
       "xpts": 23.8,
       "otWins": 1,
       "soWins": 0,
-      "playoffPct": 0.5,
+      "playoffPct": 0.6,
       "inField": false,
       "path": "Out",
       "divisionRank": 7,
@@ -945,7 +945,7 @@
       "xpts": 42.8,
       "otWins": 1,
       "soWins": 2,
-      "playoffPct": 99.6,
+      "playoffPct": 99.8,
       "inField": true,
       "path": "Pacific 2",
       "divisionRank": 2,
@@ -988,7 +988,7 @@
       "xpts": 30.5,
       "otWins": 5,
       "soWins": 4,
-      "playoffPct": 30.6,
+      "playoffPct": 27.4,
       "inField": true,
       "path": "Pacific 3",
       "divisionRank": 3,
@@ -1031,7 +1031,7 @@
       "xpts": 38.7,
       "otWins": 2,
       "soWins": 0,
-      "playoffPct": 21.9,
+      "playoffPct": 24.9,
       "inField": false,
       "path": "Out",
       "divisionRank": 4,
@@ -1074,7 +1074,7 @@
       "xpts": 32.8,
       "otWins": 1,
       "soWins": 2,
-      "playoffPct": 38.9,
+      "playoffPct": 38.8,
       "inField": false,
       "path": "Out",
       "divisionRank": 5,
@@ -1160,7 +1160,7 @@
       "xpts": 23.8,
       "otWins": 1,
       "soWins": 0,
-      "playoffPct": 0.5,
+      "playoffPct": 0.6,
       "inField": false,
       "path": "Out",
       "divisionRank": 7,
@@ -1378,7 +1378,7 @@
       "xpts": 42.8,
       "otWins": 1,
       "soWins": 2,
-      "playoffPct": 99.6,
+      "playoffPct": 99.8,
       "inField": true,
       "path": "Pacific 2",
       "divisionRank": 2,
@@ -1421,7 +1421,7 @@
       "xpts": 30.5,
       "otWins": 5,
       "soWins": 4,
-      "playoffPct": 30.6,
+      "playoffPct": 27.4,
       "inField": true,
       "path": "Pacific 3",
       "divisionRank": 3,
@@ -1464,7 +1464,7 @@
       "xpts": 38.7,
       "otWins": 2,
       "soWins": 0,
-      "playoffPct": 21.9,
+      "playoffPct": 24.9,
       "inField": false,
       "path": "Out",
       "divisionRank": 4,
@@ -1507,7 +1507,7 @@
       "xpts": 32.8,
       "otWins": 1,
       "soWins": 2,
-      "playoffPct": 38.9,
+      "playoffPct": 38.8,
       "inField": false,
       "path": "Out",
       "divisionRank": 5,
@@ -1593,7 +1593,7 @@
       "xpts": 23.8,
       "otWins": 1,
       "soWins": 0,
-      "playoffPct": 0.5,
+      "playoffPct": 0.6,
       "inField": false,
       "path": "Out",
       "divisionRank": 7,
@@ -1726,11 +1726,11 @@
         "common": "Devils",
         "logo": "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg",
         "division": "Metropolitan",
-        "pointPct": 0.711
+        "pointPct": 0.692
       },
-      "winPct": 32.9,
-      "homeWinPct": 32.9,
-      "awayWinPct": 67.1,
+      "winPct": 34.8,
+      "homeWinPct": 34.8,
+      "awayWinPct": 65.2,
       "homeAbbr": "ANA",
       "awayAbbr": "NJD",
       "homeScore": null,
@@ -2005,11 +2005,11 @@
         "common": "Penguins",
         "logo": "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg",
         "division": "Metropolitan",
-        "pointPct": 0.446
+        "pointPct": 0.434
       },
-      "winPct": 51.4,
-      "homeWinPct": 48.6,
-      "awayWinPct": 51.4,
+      "winPct": 52.6,
+      "homeWinPct": 47.4,
+      "awayWinPct": 52.6,
       "homeAbbr": "PIT",
       "awayAbbr": "ANA",
       "homeScore": null,
@@ -2031,7 +2031,7 @@
     "division": 11,
     "conference": 27,
     "backToBacks": 5,
-    "sos": 0.56
+    "sos": 0.559
   },
   "recent": [
     {
@@ -2109,11 +2109,11 @@
         "common": "Sabres",
         "logo": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg",
         "division": "Atlantic",
-        "pointPct": 0.581
+        "pointPct": 0.592
       },
-      "winPct": 37.9,
-      "homeWinPct": 62.1,
-      "awayWinPct": 37.9,
+      "winPct": 36.8,
+      "homeWinPct": 63.2,
+      "awayWinPct": 36.8,
       "homeAbbr": "BUF",
       "awayAbbr": "ANA",
       "homeScore": 3,
@@ -2492,11 +2492,11 @@
         "common": "Devils",
         "logo": "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg",
         "division": "Metropolitan",
-        "pointPct": 0.711
+        "pointPct": 0.692
       },
-      "winPct": 32.9,
-      "homeWinPct": 32.9,
-      "awayWinPct": 67.1,
+      "winPct": 34.8,
+      "homeWinPct": 34.8,
+      "awayWinPct": 65.2,
       "homeAbbr": "ANA",
       "awayAbbr": "NJD",
       "homeScore": null,
@@ -2511,7 +2511,7 @@
       "final": false,
       "interest": "Ducks game",
       "tagClass": "leafs",
-      "note": "A win banks 2 points. An overtime loss still salvages 1. Model has the Ducks at 32.9%."
+      "note": "A win banks 2 points. An overtime loss still salvages 1. Model has the Ducks at 34.8%."
     },
     {
       "id": 2026020672,
@@ -2551,7 +2551,7 @@
       "id": 2026020611,
       "date": "2026-12-26",
       "start": "2026-12-27T03:00:00Z",
-      "state": "FUT",
+      "state": "PRE",
       "venue": "SAP Center at San Jose",
       "isHome": true,
       "opponent": {
@@ -2856,7 +2856,7 @@
   "ticker": [
     "ANAHEIM DUCKS 18-18-3",
     "39 PTS \u00b7 .500",
-    "PLAYOFF ODDS 21.9%",
+    "PLAYOFF ODDS 24.9%",
     "EASIER PATH 2",
     "45 GAMES LEFT",
     "Right on the cut line"
