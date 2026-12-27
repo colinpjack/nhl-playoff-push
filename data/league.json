@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T11:39:48.742037-05:00",
+  "generatedAt": "2026-12-27T16:05:40.362377-05:00",
   "season": "2026\u201327",
   "mode": "live",
   "weekLabel": "Week of Dec 21",
@@ -1542,7 +1542,7 @@
       "formDiff": 5,
       "formDirection": "up",
       "nextLabel": "@ CHI",
-      "nextTitle": "Regular season \u00b7 Sun, Dec 27 \u00b7 3:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "\u2014",
       "magicKind": "",
       "magicTitle": "Every contender can still finish level with a club that wins out. The clinch number appears once rivals are capped."
@@ -1885,7 +1885,7 @@
       "formDiff": -5,
       "formDirection": "down",
       "nextLabel": "vs PHI",
-      "nextTitle": "Regular season \u00b7 Sun, Dec 27 \u00b7 3:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "\u2014",
       "magicKind": "",
       "magicTitle": "Every contender can still finish level with a club that wins out. The clinch number appears once rivals are capped."
@@ -2995,7 +2995,7 @@
       "formDiff": 5,
       "formDirection": "up",
       "nextLabel": "@ CHI",
-      "nextTitle": "Regular season \u00b7 Sun, Dec 27 \u00b7 3:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "\u2014",
       "magicKind": "",
       "magicTitle": "Every contender can still finish level with a club that wins out. The clinch number appears once rivals are capped.",
@@ -3966,7 +3966,7 @@
       "formDiff": -5,
       "formDirection": "down",
       "nextLabel": "vs PHI",
-      "nextTitle": "Regular season \u00b7 Sun, Dec 27 \u00b7 3:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "\u2014",
       "magicKind": "",
       "magicTitle": "Every contender can still finish level with a club that wins out. The clinch number appears once rivals are capped.",
@@ -4985,8 +4985,8 @@
     {
       "id": 2026020612,
       "date": "2026-12-27",
-      "status": "Sun, Dec 27 \u00b7 3:00 PM",
-      "live": false,
+      "status": "Live",
+      "live": true,
       "completed": false,
       "exhibition": false,
       "venue": "United Center",
@@ -4997,7 +4997,7 @@
         "nickname": "Blackhawks",
         "logo": "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg",
         "record": "13-21-2",
-        "score": ""
+        "score": 0
       },
       "away": {
         "abbr": "PHI",
@@ -5005,7 +5005,7 @@
         "nickname": "Flyers",
         "logo": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
         "record": "15-17-7",
-        "score": ""
+        "score": 0
       }
     },
     {
