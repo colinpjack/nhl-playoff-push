@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T03:19:57.455584-05:00",
+  "generatedAt": "2026-12-28T14:28:00.750207-05:00",
   "season": "2026\u201327",
   "mode": "live",
   "weekLabel": "Week of Dec 28",
@@ -709,7 +709,7 @@
       "formDiff": -8,
       "formDirection": "down",
       "nextLabel": "vs VGK",
-      "nextTitle": "Regular season \u00b7 Mon, Dec 28 \u00b7 2:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "79",
       "magicKind": "",
       "magicTitle": "79 more points guarantees a wild card, no matter how the rest of the West finishes. A win is worth 2. An overtime loss still hands the other team a point. The other route needs 86."
@@ -856,7 +856,7 @@
       "formDiff": 0,
       "formDirection": "flat",
       "nextLabel": "@ MIN",
-      "nextTitle": "Regular season \u00b7 Mon, Dec 28 \u00b7 2:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "82",
       "magicKind": "",
       "magicTitle": "82 more points guarantees Pacific top three, no matter how the rest of the West finishes. A win is worth 2. An overtime loss still hands the other team a point. The other route needs 84."
@@ -2283,7 +2283,7 @@
         "formDiff": -8,
         "formDirection": "down",
         "nextLabel": "vs VGK",
-        "nextTitle": "Regular season \u00b7 Mon, Dec 28 \u00b7 2:00 PM",
+        "nextTitle": "Regular season \u00b7 Live",
         "magicValue": "79",
         "magicKind": "",
         "magicTitle": "79 more points guarantees a wild card, no matter how the rest of the West finishes. A win is worth 2. An overtime loss still hands the other team a point. The other route needs 86."
@@ -3303,7 +3303,7 @@
       "formDiff": -8,
       "formDirection": "down",
       "nextLabel": "vs VGK",
-      "nextTitle": "Regular season \u00b7 Mon, Dec 28 \u00b7 2:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "79",
       "magicKind": "",
       "magicTitle": "79 more points guarantees a wild card, no matter how the rest of the West finishes. A win is worth 2. An overtime loss still hands the other team a point. The other route needs 86.",
@@ -3354,7 +3354,7 @@
       "formDiff": 0,
       "formDirection": "flat",
       "nextLabel": "@ MIN",
-      "nextTitle": "Regular season \u00b7 Mon, Dec 28 \u00b7 2:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "82",
       "magicKind": "",
       "magicTitle": "82 more points guarantees Pacific top three, no matter how the rest of the West finishes. A win is worth 2. An overtime loss still hands the other team a point. The other route needs 84.",
@@ -4170,7 +4170,7 @@
       "formDiff": -8,
       "formDirection": "down",
       "nextLabel": "vs VGK",
-      "nextTitle": "Regular season \u00b7 Mon, Dec 28 \u00b7 2:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "79",
       "magicKind": "",
       "magicTitle": "79 more points guarantees a wild card, no matter how the rest of the West finishes. A win is worth 2. An overtime loss still hands the other team a point. The other route needs 86."
@@ -4229,8 +4229,8 @@
     {
       "id": 2026020619,
       "date": "2026-12-28",
-      "status": "Mon, Dec 28 \u00b7 2:00 PM",
-      "live": false,
+      "status": "Live",
+      "live": true,
       "completed": false,
       "exhibition": false,
       "venue": "Grand Casino Arena",
@@ -4241,7 +4241,7 @@
         "nickname": "Wild",
         "logo": "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg",
         "record": "24-9-7",
-        "score": ""
+        "score": 0
       },
       "away": {
         "abbr": "VGK",
@@ -4249,7 +4249,7 @@
         "nickname": "Golden Knights",
         "logo": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
         "record": "20-9-10",
-        "score": ""
+        "score": 0
       }
     },
     {
