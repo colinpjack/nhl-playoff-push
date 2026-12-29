@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T05:04:52.794643-05:00",
+  "generatedAt": "2026-12-29T13:06:24.021943-05:00",
   "team": "MTL",
   "season": "2026\u201327",
   "seasonId": 20262027,
@@ -2821,6 +2821,18 @@
         "points": 4,
         "plusMinus": 3,
         "toi": "14:43"
+      },
+      {
+        "id": 8483686,
+        "name": "Adam Engstrom",
+        "position": "D",
+        "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8483686.png",
+        "gp": 25,
+        "goals": 1,
+        "assists": 1,
+        "points": 2,
+        "plusMinus": 7,
+        "toi": "12:33"
       }
     ],
     "goalies": [
