@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T13:06:24.021943-05:00",
+  "generatedAt": "2026-12-29T18:43:32.514437-05:00",
   "team": "TBL",
   "season": "2026\u201327",
   "seasonId": 20262027,
@@ -1697,7 +1697,7 @@
       "id": 2026020628,
       "date": "2026-12-29",
       "start": "2026-12-30T00:00:00Z",
-      "state": "FUT",
+      "state": "PRE",
       "venue": "Benchmark International Arena",
       "isHome": true,
       "opponent": {
@@ -2457,7 +2457,7 @@
       "id": 2026020628,
       "date": "2026-12-29",
       "start": "2026-12-30T00:00:00Z",
-      "state": "FUT",
+      "state": "PRE",
       "venue": "Benchmark International Arena",
       "isHome": true,
       "opponent": {
@@ -2855,7 +2855,7 @@
         "wins": 13,
         "losses": 10,
         "otl": 4,
-        "sv": 0.896,
+        "sv": 0.897,
         "gaa": 2.571083,
         "so": 0
       },

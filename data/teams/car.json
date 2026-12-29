@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T13:06:24.021943-05:00",
+  "generatedAt": "2026-12-29T18:43:32.514437-05:00",
   "team": "CAR",
   "season": "2026\u201327",
   "seasonId": 20262027,
@@ -1655,7 +1655,7 @@
       "id": 2026020630,
       "date": "2026-12-29",
       "start": "2026-12-30T00:00:00Z",
-      "state": "FUT",
+      "state": "PRE",
       "venue": "PPG Paints Arena",
       "isHome": false,
       "opponent": {
@@ -2415,7 +2415,7 @@
       "id": 2026020630,
       "date": "2026-12-29",
       "start": "2026-12-30T00:00:00Z",
-      "state": "FUT",
+      "state": "PRE",
       "venue": "PPG Paints Arena",
       "isHome": false,
       "opponent": {
