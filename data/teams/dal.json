@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T06:21:26.926424-05:00",
+  "generatedAt": "2026-12-30T13:44:39.889670-05:00",
   "team": "DAL",
   "season": "2026\u201327",
   "seasonId": 20262027,
@@ -2828,18 +2828,6 @@
         "sv": 0.873,
         "gaa": 3.161361,
         "so": 0
-      },
-      {
-        "id": 8477990,
-        "name": "Brandon Halverson",
-        "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8477990.png",
-        "gp": null,
-        "wins": null,
-        "losses": null,
-        "otl": null,
-        "sv": null,
-        "gaa": null,
-        "so": null
       }
     ]
   },

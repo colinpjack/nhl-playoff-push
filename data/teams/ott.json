@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T06:21:26.926424-05:00",
+  "generatedAt": "2026-12-30T13:44:39.889670-05:00",
   "team": "OTT",
   "season": "2026\u201327",
   "seasonId": 20262027,
@@ -2809,18 +2809,6 @@
         "points": 7,
         "plusMinus": 10,
         "toi": "15:03"
-      },
-      {
-        "id": 8484759,
-        "name": "Carter Yakemchuk",
-        "position": "D",
-        "headshot": "https://assets.nhle.com/mugs/nhl/20262027/OTT/8484759.png",
-        "gp": 16,
-        "goals": 1,
-        "assists": 2,
-        "points": 3,
-        "plusMinus": -5,
-        "toi": "17:30"
       }
     ],
     "goalies": [
