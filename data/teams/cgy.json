@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T01:35:13.052738-05:00",
+  "generatedAt": "2026-12-31T16:25:52.386399-05:00",
   "team": "CGY",
   "season": "2026\u201327",
   "seasonId": 20262027,
@@ -2862,6 +2862,18 @@
         "sv": 0.894,
         "gaa": 3.369083,
         "so": 0
+      },
+      {
+        "id": 8485012,
+        "name": "Kirill Zarubin",
+        "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8485012.png",
+        "gp": null,
+        "wins": null,
+        "losses": null,
+        "otl": null,
+        "sv": null,
+        "gaa": null,
+        "so": null
       }
     ]
   },

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T01:35:13.052738-05:00",
+  "generatedAt": "2026-12-31T16:25:52.386399-05:00",
   "season": "2026\u201327",
   "mode": "live",
   "weekLabel": "Week of Dec 28",
@@ -121,7 +121,7 @@
       "formDiff": 13,
       "formDirection": "up",
       "nextLabel": "@ DET",
-      "nextTitle": "Regular season \u00b7 Thu, Dec 31 \u00b7 2:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "71",
       "magicKind": "",
       "magicTitle": "71 more points guarantees Metropolitan top three, no matter how the rest of the East finishes. A win is worth 2. An overtime loss still hands the other team a point."
@@ -464,7 +464,7 @@
       "formDiff": 13,
       "formDirection": "up",
       "nextLabel": "@ DET",
-      "nextTitle": "Regular season \u00b7 Thu, Dec 31 \u00b7 2:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "71",
       "magicKind": "",
       "magicTitle": "71 more points guarantees Metropolitan top three, no matter how the rest of the East finishes. A win is worth 2. An overtime loss still hands the other team a point."
@@ -611,7 +611,7 @@
       "formDiff": 5,
       "formDirection": "up",
       "nextLabel": "vs PIT",
-      "nextTitle": "Regular season \u00b7 Thu, Dec 31 \u00b7 2:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "81",
       "magicKind": "",
       "magicTitle": "81 more points guarantees a wild card, no matter how the rest of the East finishes. A win is worth 2. An overtime loss still hands the other team a point. The other route needs 82."
@@ -758,7 +758,7 @@
       "formDiff": 1,
       "formDirection": "up",
       "nextLabel": "vs STL",
-      "nextTitle": "Regular season \u00b7 Thu, Dec 31 \u00b7 3:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "79",
       "magicKind": "",
       "magicTitle": "79 more points guarantees Pacific top three, no matter how the rest of the West finishes. A win is worth 2. An overtime loss still hands the other team a point."
@@ -856,7 +856,7 @@
       "formDiff": 6,
       "formDirection": "up",
       "nextLabel": "@ CBJ",
-      "nextTitle": "Regular season \u00b7 Thu, Dec 31 \u00b7 2:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "90",
       "magicKind": "",
       "magicTitle": "90 more points guarantees Metropolitan top three, no matter how the rest of the East finishes. A win is worth 2. An overtime loss still hands the other team a point."
@@ -1003,7 +1003,7 @@
       "formDiff": 1,
       "formDirection": "up",
       "nextLabel": "@ TBL",
-      "nextTitle": "Regular season \u00b7 Thu, Dec 31 \u00b7 2:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "86",
       "magicKind": "",
       "magicTitle": "86 more points guarantees a wild card, no matter how the rest of the East finishes. A win is worth 2. An overtime loss still hands the other team a point. The other route needs 87."
@@ -1248,7 +1248,7 @@
       "formDiff": -3,
       "formDirection": "down",
       "nextLabel": "@ VGK",
-      "nextTitle": "Regular season \u00b7 Thu, Dec 31 \u00b7 3:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "86",
       "magicKind": "",
       "magicTitle": "86 more points guarantees a wild card, no matter how the rest of the West finishes. A win is worth 2. An overtime loss still hands the other team a point. The other route needs 94."
@@ -1493,7 +1493,7 @@
       "formDiff": -8,
       "formDirection": "down",
       "nextLabel": "vs MTL",
-      "nextTitle": "Regular season \u00b7 Thu, Dec 31 \u00b7 2:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "88",
       "magicKind": "",
       "magicTitle": "88 more points guarantees a wild card, no matter how the rest of the East finishes. A win is worth 2. An overtime loss still hands the other team a point. The other route needs 89."
@@ -1542,7 +1542,7 @@
       "formDiff": -2,
       "formDirection": "down",
       "nextLabel": "vs WSH",
-      "nextTitle": "Regular season \u00b7 Thu, Dec 31 \u00b7 2:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "\u2014",
       "magicKind": "",
       "magicTitle": "Every contender can still finish level with a club that wins out. The clinch number appears once rivals are capped."
@@ -1738,7 +1738,7 @@
       "formDiff": 1,
       "formDirection": "up",
       "nextLabel": "vs CAR",
-      "nextTitle": "Regular season \u00b7 Thu, Dec 31 \u00b7 2:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "\u2014",
       "magicKind": "",
       "magicTitle": "Every contender can still finish level with a club that wins out. The clinch number appears once rivals are capped."
@@ -1934,7 +1934,7 @@
       "formDiff": -10,
       "formDirection": "down",
       "nextLabel": "@ OTT",
-      "nextTitle": "Regular season \u00b7 Thu, Dec 31 \u00b7 2:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "\u2014",
       "magicKind": "",
       "magicTitle": "Every contender can still finish level with a club that wins out. The clinch number appears once rivals are capped."
@@ -2036,7 +2036,7 @@
         "formDiff": 13,
         "formDirection": "up",
         "nextLabel": "@ DET",
-        "nextTitle": "Regular season \u00b7 Thu, Dec 31 \u00b7 2:00 PM",
+        "nextTitle": "Regular season \u00b7 Live",
         "magicValue": "71",
         "magicKind": "",
         "magicTitle": "71 more points guarantees Metropolitan top three, no matter how the rest of the East finishes. A win is worth 2. An overtime loss still hands the other team a point."
@@ -2134,7 +2134,7 @@
         "formDiff": 6,
         "formDirection": "up",
         "nextLabel": "@ CBJ",
-        "nextTitle": "Regular season \u00b7 Thu, Dec 31 \u00b7 2:00 PM",
+        "nextTitle": "Regular season \u00b7 Live",
         "magicValue": "90",
         "magicKind": "",
         "magicTitle": "90 more points guarantees Metropolitan top three, no matter how the rest of the East finishes. A win is worth 2. An overtime loss still hands the other team a point."
@@ -2183,7 +2183,7 @@
         "formDiff": 5,
         "formDirection": "up",
         "nextLabel": "vs PIT",
-        "nextTitle": "Regular season \u00b7 Thu, Dec 31 \u00b7 2:00 PM",
+        "nextTitle": "Regular season \u00b7 Live",
         "magicValue": "81",
         "magicKind": "",
         "magicTitle": "81 more points guarantees a wild card, no matter how the rest of the East finishes. A win is worth 2. An overtime loss still hands the other team a point. The other route needs 82."
@@ -2283,7 +2283,7 @@
         "formDiff": -10,
         "formDirection": "down",
         "nextLabel": "@ OTT",
-        "nextTitle": "Regular season \u00b7 Thu, Dec 31 \u00b7 2:00 PM",
+        "nextTitle": "Regular season \u00b7 Live",
         "magicValue": "\u2014",
         "magicKind": "",
         "magicTitle": "Every contender can still finish level with a club that wins out. The clinch number appears once rivals are capped."
@@ -2332,7 +2332,7 @@
         "formDiff": -8,
         "formDirection": "down",
         "nextLabel": "vs MTL",
-        "nextTitle": "Regular season \u00b7 Thu, Dec 31 \u00b7 2:00 PM",
+        "nextTitle": "Regular season \u00b7 Live",
         "magicValue": "88",
         "magicKind": "",
         "magicTitle": "88 more points guarantees a wild card, no matter how the rest of the East finishes. A win is worth 2. An overtime loss still hands the other team a point. The other route needs 89."
@@ -2434,7 +2434,7 @@
       "formDiff": 13,
       "formDirection": "up",
       "nextLabel": "@ DET",
-      "nextTitle": "Regular season \u00b7 Thu, Dec 31 \u00b7 2:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "71",
       "magicKind": "",
       "magicTitle": "71 more points guarantees Metropolitan top three, no matter how the rest of the East finishes. A win is worth 2. An overtime loss still hands the other team a point.",
@@ -2485,7 +2485,7 @@
       "formDiff": 5,
       "formDirection": "up",
       "nextLabel": "vs PIT",
-      "nextTitle": "Regular season \u00b7 Thu, Dec 31 \u00b7 2:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "81",
       "magicKind": "",
       "magicTitle": "81 more points guarantees a wild card, no matter how the rest of the East finishes. A win is worth 2. An overtime loss still hands the other team a point. The other route needs 82.",
@@ -2638,7 +2638,7 @@
       "formDiff": 1,
       "formDirection": "up",
       "nextLabel": "@ TBL",
-      "nextTitle": "Regular season \u00b7 Thu, Dec 31 \u00b7 2:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "86",
       "magicKind": "",
       "magicTitle": "86 more points guarantees a wild card, no matter how the rest of the East finishes. A win is worth 2. An overtime loss still hands the other team a point. The other route needs 87.",
@@ -2740,7 +2740,7 @@
       "formDiff": -8,
       "formDirection": "down",
       "nextLabel": "vs MTL",
-      "nextTitle": "Regular season \u00b7 Thu, Dec 31 \u00b7 2:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "88",
       "magicKind": "",
       "magicTitle": "88 more points guarantees a wild card, no matter how the rest of the East finishes. A win is worth 2. An overtime loss still hands the other team a point. The other route needs 89.",
@@ -2893,7 +2893,7 @@
       "formDiff": 6,
       "formDirection": "up",
       "nextLabel": "@ CBJ",
-      "nextTitle": "Regular season \u00b7 Thu, Dec 31 \u00b7 2:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "90",
       "magicKind": "",
       "magicTitle": "90 more points guarantees Metropolitan top three, no matter how the rest of the East finishes. A win is worth 2. An overtime loss still hands the other team a point.",
@@ -2995,7 +2995,7 @@
       "formDiff": -2,
       "formDirection": "down",
       "nextLabel": "vs WSH",
-      "nextTitle": "Regular season \u00b7 Thu, Dec 31 \u00b7 2:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "\u2014",
       "magicKind": "",
       "magicTitle": "Every contender can still finish level with a club that wins out. The clinch number appears once rivals are capped.",
@@ -3097,7 +3097,7 @@
       "formDiff": 1,
       "formDirection": "up",
       "nextLabel": "vs CAR",
-      "nextTitle": "Regular season \u00b7 Thu, Dec 31 \u00b7 2:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "\u2014",
       "magicKind": "",
       "magicTitle": "Every contender can still finish level with a club that wins out. The clinch number appears once rivals are capped.",
@@ -3199,7 +3199,7 @@
       "formDiff": -10,
       "formDirection": "down",
       "nextLabel": "@ OTT",
-      "nextTitle": "Regular season \u00b7 Thu, Dec 31 \u00b7 2:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "\u2014",
       "magicKind": "",
       "magicTitle": "Every contender can still finish level with a club that wins out. The clinch number appears once rivals are capped.",
@@ -3354,7 +3354,7 @@
       "formDiff": 1,
       "formDirection": "up",
       "nextLabel": "vs STL",
-      "nextTitle": "Regular season \u00b7 Thu, Dec 31 \u00b7 3:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "79",
       "magicKind": "",
       "magicTitle": "79 more points guarantees Pacific top three, no matter how the rest of the West finishes. A win is worth 2. An overtime loss still hands the other team a point.",
@@ -3660,7 +3660,7 @@
       "formDiff": -3,
       "formDirection": "down",
       "nextLabel": "@ VGK",
-      "nextTitle": "Regular season \u00b7 Thu, Dec 31 \u00b7 3:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "86",
       "magicKind": "",
       "magicTitle": "86 more points guarantees a wild card, no matter how the rest of the West finishes. A win is worth 2. An overtime loss still hands the other team a point. The other route needs 94.",
@@ -4072,7 +4072,7 @@
       "formDiff": 5,
       "formDirection": "up",
       "nextLabel": "vs PIT",
-      "nextTitle": "Regular season \u00b7 Thu, Dec 31 \u00b7 2:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "81",
       "magicKind": "",
       "magicTitle": "81 more points guarantees a wild card, no matter how the rest of the East finishes. A win is worth 2. An overtime loss still hands the other team a point. The other route needs 82."
@@ -4121,7 +4121,7 @@
       "formDiff": 13,
       "formDirection": "up",
       "nextLabel": "@ DET",
-      "nextTitle": "Regular season \u00b7 Thu, Dec 31 \u00b7 2:00 PM",
+      "nextTitle": "Regular season \u00b7 Live",
       "magicValue": "71",
       "magicKind": "",
       "magicTitle": "71 more points guarantees Metropolitan top three, no matter how the rest of the East finishes. A win is worth 2. An overtime loss still hands the other team a point."
@@ -4873,8 +4873,8 @@
     {
       "id": 2026020642,
       "date": "2026-12-31",
-      "status": "Thu, Dec 31 \u00b7 2:00 PM",
-      "live": false,
+      "status": "Live",
+      "live": true,
       "completed": false,
       "exhibition": false,
       "venue": "Canadian Tire Centre",
@@ -4885,7 +4885,7 @@
         "nickname": "Senators",
         "logo": "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg",
         "record": "24-11-5",
-        "score": ""
+        "score": 5
       },
       "away": {
         "abbr": "PIT",
@@ -4893,14 +4893,14 @@
         "nickname": "Penguins",
         "logo": "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg",
         "record": "15-21-3",
-        "score": ""
+        "score": 2
       }
     },
     {
       "id": 2026020643,
       "date": "2026-12-31",
-      "status": "Thu, Dec 31 \u00b7 2:00 PM",
-      "live": false,
+      "status": "Live",
+      "live": true,
       "completed": false,
       "exhibition": false,
       "venue": "Little Caesars Arena",
@@ -4911,7 +4911,7 @@
         "nickname": "Red Wings",
         "logo": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
         "record": "15-20-5",
-        "score": ""
+        "score": 3
       },
       "away": {
         "abbr": "CAR",
@@ -4919,14 +4919,14 @@
         "nickname": "Hurricanes",
         "logo": "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg",
         "record": "30-6-3",
-        "score": ""
+        "score": 4
       }
     },
     {
       "id": 2026020644,
       "date": "2026-12-31",
-      "status": "Thu, Dec 31 \u00b7 2:00 PM",
-      "live": false,
+      "status": "Live",
+      "live": true,
       "completed": false,
       "exhibition": false,
       "venue": "Benchmark International Arena",
@@ -4937,7 +4937,7 @@
         "nickname": "Lightning",
         "logo": "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg",
         "record": "20-14-6",
-        "score": ""
+        "score": 1
       },
       "away": {
         "abbr": "MTL",
@@ -4945,14 +4945,14 @@
         "nickname": "Canadiens",
         "logo": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
         "record": "20-13-8",
-        "score": ""
+        "score": 4
       }
     },
     {
       "id": 2026020645,
       "date": "2026-12-31",
-      "status": "Thu, Dec 31 \u00b7 2:00 PM",
-      "live": false,
+      "status": "Live",
+      "live": true,
       "completed": false,
       "exhibition": false,
       "venue": "Nationwide Arena",
@@ -4963,7 +4963,7 @@
         "nickname": "Blue Jackets",
         "logo": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg",
         "record": "19-18-2",
-        "score": ""
+        "score": 3
       },
       "away": {
         "abbr": "WSH",
@@ -4971,14 +4971,14 @@
         "nickname": "Capitals",
         "logo": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg",
         "record": "22-15-0",
-        "score": ""
+        "score": 8
       }
     },
     {
       "id": 2026020646,
       "date": "2026-12-31",
-      "status": "Thu, Dec 31 \u00b7 3:00 PM",
-      "live": false,
+      "status": "Live",
+      "live": true,
       "completed": false,
       "exhibition": false,
       "venue": "T-Mobile Arena",
@@ -4989,7 +4989,7 @@
         "nickname": "Golden Knights",
         "logo": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
         "record": "21-9-11",
-        "score": ""
+        "score": 2
       },
       "away": {
         "abbr": "STL",
@@ -4997,7 +4997,7 @@
         "nickname": "Blues",
         "logo": "https://assets.nhle.com/logos/nhl/svg/STL_light.svg",
         "record": "21-16-4",
-        "score": ""
+        "score": 2
       }
     },
     {
