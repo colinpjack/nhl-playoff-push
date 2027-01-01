@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T04:52:22.363072-05:00",
+  "generatedAt": "2027-01-01T13:16:21.580565-05:00",
   "team": "EDM",
   "season": "2026\u201327",
   "seasonId": 20262027,
@@ -2790,6 +2790,18 @@
         "points": 1,
         "plusMinus": -7,
         "toi": "13:44"
+      },
+      {
+        "id": 8477384,
+        "name": "Joshua Brown",
+        "position": "D",
+        "headshot": "https://assets.nhle.com/mugs/nhl/20262027/EDM/8477384.png",
+        "gp": 1,
+        "goals": 0,
+        "assists": 0,
+        "points": 0,
+        "plusMinus": -1,
+        "toi": "8:42"
       }
     ],
     "goalies": [

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T04:52:22.363072-05:00",
+  "generatedAt": "2027-01-01T13:16:21.580565-05:00",
   "team": "DET",
   "season": "2026\u201327",
   "seasonId": 20262027,
@@ -2827,18 +2827,6 @@
       }
     ],
     "goalies": [
-      {
-        "id": 8476434,
-        "name": "John Gibson",
-        "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8476434.png",
-        "gp": 19,
-        "wins": 5,
-        "losses": 11,
-        "otl": 1,
-        "sv": 0.856,
-        "gaa": 3.493881,
-        "so": 1
-      },
       {
         "id": 8480193,
         "name": "Daniil Tarasov",
